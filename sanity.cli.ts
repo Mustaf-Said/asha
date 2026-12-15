@@ -5,4 +5,5 @@ export default defineCliConfig({
     projectId: "4fnznls9",
     dataset: "production",
   },
+  studioHost: "asha",
 });
