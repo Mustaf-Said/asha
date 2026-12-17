@@ -2,12 +2,12 @@
 
 import { useTranslations } from "@/lib/translations";
 
-// Payment links for each package (e.g. from Nomod).
+// Payment links for each package (Ziina).
 // Leave a link empty ("") and its button shows "Booking opens soon".
 const PAYMENT_LINKS = {
-  basic: "",
-  standard: "",
-  premium: "",
+  basic: "https://pay.ziina.com/arabnursementor/to33a43IG",
+  standard: "https://pay.ziina.com/arabnursementor/mXhKKfTDJ",
+  premium: "https://pay.ziina.com/arabnursementor/SouHNYLT_",
 };
 
 // End-of-year offer ends at midnight on 31 December 2026 (UAE time).
