@@ -10,6 +10,10 @@ const PAYMENT_LINKS = {
   premium: "",
 };
 
+// End-of-year offer ends at midnight on 31 December 2026 (UAE time).
+// After that, the regular prices show automatically.
+const OFFER_ENDS = new Date("2027-01-01T00:00:00+04:00");
+
 const TIKTOK_URL = "https://www.tiktok.com/@arab.nurse.mentor";
 
 const splitItems = (value: string) => value.split("|").map((item) => item.trim());
@@ -17,11 +21,12 @@ const splitItems = (value: string) => value.split("|").map((item) => item.trim()
 export default function ConsultationPackages() {
   const { t, lang } = useTranslations();
   const isRtl = lang === "ar";
+  const offerActive = new Date() < OFFER_ENDS;
 
   const packages = [
-    { id: "basic", name: t("pkgBasicName"), tag: t("pkgBasicTag"), price: t("pkgBasicPrice"), regular: t("pkgBasicRegular"), items: t("pkgBasicItems"), link: PAYMENT_LINKS.basic, featured: false },
-    { id: "standard", name: t("pkgStandardName"), tag: t("pkgStandardTag"), price: t("pkgStandardPrice"), regular: t("pkgStandardRegular"), items: t("pkgStandardItems"), link: PAYMENT_LINKS.standard, featured: false },
-    { id: "premium", name: t("pkgPremiumName"), tag: t("pkgPremiumTag"), price: t("pkgPremiumPrice"), regular: t("pkgPremiumRegular"), items: t("pkgPremiumItems"), link: PAYMENT_LINKS.premium, featured: true },
+    { id: "basic", name: t("pkgBasicName"), tag: t("pkgBasicTag"), price: offerActive ? t("pkgBasicPrice") : t("pkgBasicRegular"), regular: t("pkgBasicRegular"), items: t("pkgBasicItems"), link: PAYMENT_LINKS.basic, featured: false },
+    { id: "standard", name: t("pkgStandardName"), tag: t("pkgStandardTag"), price: offerActive ? t("pkgStandardPrice") : t("pkgStandardRegular"), regular: t("pkgStandardRegular"), items: t("pkgStandardItems"), link: PAYMENT_LINKS.standard, featured: false },
+    { id: "premium", name: t("pkgPremiumName"), tag: t("pkgPremiumTag"), price: offerActive ? t("pkgPremiumPrice") : t("pkgPremiumRegular"), regular: t("pkgPremiumRegular"), items: t("pkgPremiumItems"), link: PAYMENT_LINKS.premium, featured: true },
   ];
 
   return (
@@ -36,7 +41,9 @@ export default function ConsultationPackages() {
           <p className="mt-6 inline-block bg-white border border-teal-200 text-teal-800 text-sm font-medium px-4 py-2 rounded-full">
             {t("consultSeatsNote")}
           </p>
-          <p className="mt-3 text-base font-semibold text-teal-800">{t("consultOfferNote")}</p>
+          {offerActive && (
+            <p className="mt-3 text-base font-semibold text-teal-800">{t("consultOfferNote")}</p>
+          )}
         </div>
       </section>
 
@@ -60,9 +67,11 @@ export default function ConsultationPackages() {
               <p className="mt-2 text-4xl font-bold text-teal-700" dir="ltr">
                 {pkg.price}
               </p>
-              <p className="mt-1 text-sm text-slate-500">
-                {t("consultFromJan")}: <span dir="ltr">{pkg.regular}</span>
-              </p>
+              {offerActive && (
+                <p className="mt-1 text-sm text-slate-500">
+                  {t("consultFromJan")}: <span dir="ltr">{pkg.regular}</span>
+                </p>
+              )}
               <ul className="mt-6 space-y-3 text-slate-700 flex-1">
                 {splitItems(pkg.items).map((item) => (
                   <li key={item} className="flex gap-2">
