@@ -1,0 +1,131 @@
+"use client";
+
+import { useTranslations } from "@/lib/translations";
+
+// Payment links for each package (e.g. from Nomod).
+// Leave a link empty ("") and its button shows "Booking opens soon".
+const PAYMENT_LINKS = {
+  basic: "",
+  standard: "",
+  premium: "",
+};
+
+const TIKTOK_URL = "https://www.tiktok.com/@arab.nurse.mentor";
+
+const splitItems = (value: string) => value.split("|").map((item) => item.trim());
+
+export default function ConsultationPackages() {
+  const { t, lang } = useTranslations();
+  const isRtl = lang === "ar";
+
+  const packages = [
+    { id: "basic", name: t("pkgBasicName"), price: t("pkgBasicPrice"), items: t("pkgBasicItems"), link: PAYMENT_LINKS.basic, featured: false },
+    { id: "standard", name: t("pkgStandardName"), price: t("pkgStandardPrice"), items: t("pkgStandardItems"), link: PAYMENT_LINKS.standard, featured: false },
+    { id: "premium", name: t("pkgPremiumName"), price: t("pkgPremiumPrice"), items: t("pkgPremiumItems"), link: PAYMENT_LINKS.premium, featured: true },
+  ];
+
+  return (
+    <div dir={isRtl ? "rtl" : "ltr"}>
+      {/* Hero */}
+      <section className="bg-linear-to-br from-teal-50 to-slate-50 py-16">
+        <div className="max-w-4xl mx-auto px-6 text-center">
+          <h1 className="text-4xl md:text-5xl font-semibold text-teal-900 leading-tight">
+            {t("consultPageTitle")}
+          </h1>
+          <p className="mt-4 text-lg text-slate-600">{t("consultPageDesc")}</p>
+          <p className="mt-6 inline-block bg-white border border-teal-200 text-teal-800 text-sm font-medium px-4 py-2 rounded-full">
+            {t("consultSeatsNote")}
+          </p>
+        </div>
+      </section>
+
+      {/* Packages */}
+      <section className="max-w-6xl mx-auto px-6 py-16">
+        <div className="grid md:grid-cols-3 gap-6 items-stretch">
+          {packages.map((pkg) => (
+            <div
+              key={pkg.id}
+              className={`relative flex flex-col bg-white rounded-xl p-6 border ${
+                pkg.featured ? "border-teal-500 shadow-lg ring-2 ring-teal-500" : "border-slate-200"
+              }`}
+            >
+              {pkg.featured && (
+                <span className="absolute -top-3 start-6 bg-teal-600 text-white text-xs font-semibold px-3 py-1 rounded-full">
+                  {t("consultPopular")}
+                </span>
+              )}
+              <h2 className="text-xl font-semibold text-slate-900">{pkg.name}</h2>
+              <p className="mt-2 text-4xl font-bold text-teal-700" dir="ltr">
+                {pkg.price}
+              </p>
+              <ul className="mt-6 space-y-3 text-slate-700 flex-1">
+                {splitItems(pkg.items).map((item) => (
+                  <li key={item} className="flex gap-2">
+                    <span className="text-teal-600 font-bold">✓</span>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+              {pkg.link ? (
+                <a
+                  href={pkg.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-8 block text-center bg-teal-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-teal-700 transition"
+                >
+                  {t("consultBookBtn")}
+                </a>
+              ) : (
+                <span className="mt-8 block text-center bg-slate-100 text-slate-500 px-6 py-3 rounded-lg font-medium">
+                  {t("consultBookingSoon")}
+                </span>
+              )}
+            </div>
+          ))}
+        </div>
+
+        <p className="mt-8 text-center text-sm text-slate-600">{t("consultWhatsAppNote")}</p>
+      </section>
+
+      {/* How it works + Good to know */}
+      <section className="bg-slate-50 py-16">
+        <div className="max-w-5xl mx-auto px-6 grid md:grid-cols-2 gap-10">
+          <div>
+            <h2 className="text-2xl font-semibold text-teal-900">{t("consultHowTitle")}</h2>
+            <ol className="mt-6 space-y-4">
+              {splitItems(t("consultHowItems")).map((item, index) => (
+                <li key={item} className="flex gap-3 items-start">
+                  <span className="shrink-0 w-8 h-8 rounded-full bg-teal-600 text-white flex items-center justify-center font-semibold">
+                    {index + 1}
+                  </span>
+                  <span className="pt-1 text-slate-700">{item}</span>
+                </li>
+              ))}
+            </ol>
+          </div>
+          <div>
+            <h2 className="text-2xl font-semibold text-teal-900">{t("consultRulesTitle")}</h2>
+            <ul className="mt-6 space-y-3 text-slate-700">
+              {splitItems(t("consultRulesItems")).map((item) => (
+                <li key={item} className="flex gap-2">
+                  <span className="text-teal-600">•</span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+        <div className="mt-12 text-center">
+          <a
+            href={TIKTOK_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block border border-slate-300 px-6 py-3 rounded-lg text-slate-700 hover:bg-slate-100 transition"
+          >
+            {t("consultMessageMe")} <span dir="ltr">@arab.nurse.mentor</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  );
+}

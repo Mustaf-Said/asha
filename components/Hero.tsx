@@ -18,11 +18,11 @@ export default function Hero() {
         </p>
 
         <div className="mt-10 flex justify-center gap-4">
-          <Link href="/guidance" className="bg-teal-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-teal-700 transition">
-            {t('exploreGuidance')}
+          <Link href="/consultation" className="bg-teal-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-teal-700 transition">
+            {t('seePackages')}
           </Link>
-          <Link href="/community" className="border border-slate-300 px-6 py-3 rounded-lg text-slate-700 hover:bg-slate-100 transition">
-            {t('joinCommunity')}
+          <Link href="/guidance" className="border border-slate-300 px-6 py-3 rounded-lg text-slate-700 hover:bg-slate-100 transition">
+            {t('exploreGuidance')}
           </Link>
         </div>
       </div>

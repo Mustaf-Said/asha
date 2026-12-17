@@ -100,7 +100,7 @@ export default function Header() {
             className="flex items-center gap-2 text-white font-bold text-xl hover:opacity-90 transition"
           >
             <Icons.Globe />
-            <span>GlobalNurse</span>
+            <span>{t('brandName')}</span>
           </Link>
 
           {/* Desktop Nav */}
@@ -149,13 +149,13 @@ export default function Header() {
             </Link>
 
             <Link
-              href="/shop"
-              className={`px-3 py-2 rounded-lg transition font-medium ${pathname === "/shop"
+              href="/consultation"
+              className={`px-3 py-2 rounded-lg transition font-medium ${pathname === "/consultation"
                 ? "bg-white/20 text-white"
                 : "text-white hover:bg-white/10"
                 }`}
             >
-              {t('shop')}
+              {t('consultation')}
             </Link>
 
             <Link
@@ -342,14 +342,14 @@ export default function Header() {
               </Link>
 
               <Link
-                href="/shop"
+                href="/consultation"
                 onClick={() => setMobileOpen(false)}
-                className={`px-4 py-3 rounded-lg transition font-medium ${pathname === "/shop"
+                className={`px-4 py-3 rounded-lg transition font-medium ${pathname === "/consultation"
                   ? "bg-white/20 text-white"
                   : "text-white hover:bg-teal-600"
                   }`}
               >
-                {t('shop')}
+                {t('consultation')}
               </Link>
 
               <Link

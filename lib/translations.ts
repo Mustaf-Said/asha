@@ -19,10 +19,13 @@ export const translations = {
     signIn: "Sign In",
     getStarted: "Get Started",
     signOut: "Sign Out",
+    consultation: "Consultation",
+    brandName: "Arab Nurse Mentor",
 
     // Hero
-    heroTitle: "Supporting Nurses & Nursing Students Worldwide",
-    heroDescription: "Practical guidance, leadership support, and a professional nursing community built by nurses, for nurses.",
+    heroTitle: "Your Path to Nursing in Ireland, in Arabic",
+    heroDescription: "1:1 guidance from Asha, an oncology nurse with 16 years of experience in the Gulf and Ireland. Clear steps for registration, English exams, interviews and moving.",
+    seePackages: "See Packages",
     exploreGuidance: "Explore Guidance",
     joinCommunity: "Join Community",
 
@@ -55,8 +58,8 @@ export const translations = {
     startDiscussion: "Start a Discussion",
 
     // Authority Section
-    authorityTitle: "Built by Nurses, for Nurses",
-    authorityDesc: "GlobalNurse is created and maintained by experienced nursing professionals committed to supporting the global nursing community.",
+    authorityTitle: "From a Nurse Who Made the Move",
+    authorityDesc: "Arab Nurse Mentor is run by Asha, a nurse who moved from the Gulf to Ireland. She helps Arab nurses take the same path with clear, honest guidance.",
     learnMore: "Learn More About Asha",
     expertGuidance: "Expert Guidance",
     expertGuidanceDesc: "Evidence-based resources from experienced professionals",
@@ -66,8 +69,8 @@ export const translations = {
     continuousSupportDesc: "Regular updates and ongoing professional development",
 
     // Footer
-    footerBrandTitle: "Nursing Platform",
-    footerBrandDesc: "Supporting nurses and nursing students worldwide with professional guidance, leadership support, and a trusted community.",
+    footerBrandTitle: "Arab Nurse Mentor",
+    footerBrandDesc: "Honest, practical guidance for Arab nurses who want to work in Ireland.",
     footerGuidance: "Guidance",
     footerCommunity: "Community",
     footerJoinCommunity: "Join the Community",
@@ -77,8 +80,31 @@ export const translations = {
     footerDisclaimer: "Disclaimer",
     footerPrivacy: "Privacy Policy",
     footerTerms: "Terms & Conditions",
-    footerCopyright: "Nursing Platform. All rights reserved.",
-    footerEducational: "Educational content only – not medical advice.",
+    footerCopyright: "Arab Nurse Mentor. All rights reserved.",
+    footerEducational: "Guidance and education only – not medical or legal advice.",
+
+    // Consultation Page
+    consultPageTitle: "1:1 Consultation for Nurses Moving to Ireland",
+    consultPageDesc: "Every package starts with a 30-minute online session with Asha. Choose how much support you want after it.",
+    consultSeatsNote: "Only 15 nurses per batch – places are booked in order of payment.",
+    consultPopular: "Most complete",
+    consultBookBtn: "Book Now",
+    consultBookingSoon: "Booking opens soon",
+    consultMessageMe: "Questions? Message me on TikTok",
+    pkgBasicName: "Basic",
+    pkgBasicPrice: "€49",
+    pkgBasicItems: "30-minute 1:1 online session|A written plan with your next steps",
+    pkgStandardName: "Standard",
+    pkgStandardPrice: "€69",
+    pkgStandardItems: "30-minute 1:1 online session|A written plan with your next steps|14 days of WhatsApp support",
+    pkgPremiumName: "Premium",
+    pkgPremiumPrice: "€89",
+    pkgPremiumItems: "30-minute 1:1 online session|A written plan with your next steps|30 days of WhatsApp support|Interview and adaptation support|English exam support (free OET and IELTS resources)|Moving help: recruitment agencies that are free for nurses, housing near the hospital and transport tips",
+    consultWhatsAppNote: "WhatsApp support: I answer during one set hour each day, and you get a reply within 3 days.",
+    consultHowTitle: "How It Works",
+    consultHowItems: "Choose your package and pay|Send me your payment confirmation|We book your 30-minute online session",
+    consultRulesTitle: "Good to Know",
+    consultRulesItems: "No CV writing|No job guarantee – the hiring decision is the employer's|Guidance and education only – not medical or legal advice",
 
     // Career Paths Page
     careerPathsPageTitle: "Nursing Career Paths",
@@ -152,10 +178,13 @@ export const translations = {
     signIn: "Gal",
     getStarted: "Bilow",
     signOut: "Ka bax",
+    consultation: "La-tashi",
+    brandName: "Arab Nurse Mentor",
 
     // Hero
-    heroTitle: "Taageerida Kalkaaliyayaasha iyo Ardayda Kalkaaliyaha Aduunka oo dhan",
-    heroDescription: "Hago ficil ah, taageero hoggaamin, iyo bulsho xirfad leh oo kalkaaliyeyaal ku dhisan, kalkaaliyeyaal u.",
+    heroTitle: "Jidkaaga Kalkaalinta Ireland, Luqaddaada",
+    heroDescription: "Hago gaar ah oo Asha ka timaada, kalkaaliye kansarka oo 16 sano khibrad ku leh Khaliijka iyo Ireland. Tallaabooyin cad oo diiwaangelinta, imtixaanka Ingiriisiga, wareysiyada iyo guuritaanka ah.",
+    seePackages: "Eeg Xirmooyinka",
     exploreGuidance: "Baadh Hagaha",
     joinCommunity: "Ku biir Bulshada",
 
@@ -188,8 +217,8 @@ export const translations = {
     startDiscussion: "Bilow Wadahadal",
 
     // Authority Section
-    authorityTitle: "Waxaa dhisay Kalkaaliyayaasha, Kalkaaliyayaasha u",
-    authorityDesc: "GlobalNurse waxaa abuuray oo maamulay xirfadlayaal kalkaaliye oo khibrad leh oo ku dheersan taageerada bulshada kalkaaliyaha caalamiga ah.",
+    authorityTitle: "Kalkaaliye Horey U Soo Maray Jidkan",
+    authorityDesc: "Arab Nurse Mentor waxaa maamusha Asha, kalkaaliye ka guurtay Khaliijka una guurtay Ireland. Waxay ka caawisaa kalkaaliyeyaasha Carabta inay isla jidkaas maraan iyadoo siinaysa hago cad oo daacad ah.",
     learnMore: "Wax badan ka baro Asha",
     expertGuidance: "Hago Khibrad",
     expertGuidanceDesc: "Kheyraadka caddaynta ku salaysan xirfadlayaal khibrad leh",
@@ -199,8 +228,8 @@ export const translations = {
     continuousSupportDesc: "Cusboonaysiinyo joogto ah iyo horumarinta xirfadda oo socota",
 
     // Footer
-    footerBrandTitle: "Barnaamijka Kalkaalinta",
-    footerBrandDesc: "Taageerada kalkaaliyeyaasha iyo ardayda kalkaaliyaha aduunka oo dhan iyada oo la siinayo hago xirfad leh, taageero hoggaamin, iyo bulsho la isku halayn karo.",
+    footerBrandTitle: "Arab Nurse Mentor",
+    footerBrandDesc: "Hago daacad ah oo ficil ah oo loogu talagalay kalkaaliyeyaasha Carabta ee doonaya inay ka shaqeeyaan Ireland.",
     footerGuidance: "Hago",
     footerCommunity: "Bulsho",
     footerJoinCommunity: "Ku biir Bulshada",
@@ -210,8 +239,31 @@ export const translations = {
     footerDisclaimer: "Iska kaashasho",
     footerPrivacy: "Siyaasadda Sirta",
     footerTerms: "Shuruudaha & Xaalado",
-    footerCopyright: "Barnaamijka Kalkaalinta. Xuquuqda oo dhan way ka dhawran yihiin.",
-    footerEducational: "Macluumaadka waxbarasho oo kaliya - ma aha talo caafimaad.",
+    footerCopyright: "Arab Nurse Mentor. Xuquuqda oo dhan way dhowran yihiin.",
+    footerEducational: "Hago iyo waxbarasho oo kaliya - ma aha talo caafimaad ama sharci.",
+
+    // Consultation Page
+    consultPageTitle: "La-tashi Gaar ah oo Kalkaaliyeyaasha U Guuraya Ireland",
+    consultPageDesc: "Xirmo kasta waxay ku bilaabataa kulan online ah oo 30 daqiiqo ah oo lala yeesho Asha. Dooro inta taageero ah ee aad rabto kadib.",
+    consultSeatsNote: "15 kalkaaliye oo kaliya kooxdiiba – boosaska waxaa loo qabtaa sida lacagta loo bixiyo.",
+    consultPopular: "Ugu dhammaystiran",
+    consultBookBtn: "Hadda Qabso",
+    consultBookingSoon: "Qabsashadu dhowaan way furmaysaa",
+    consultMessageMe: "Su'aalo? Fariin iigu soo dir TikTok",
+    pkgBasicName: "Aasaasi",
+    pkgBasicPrice: "€49",
+    pkgBasicItems: "Kulan online ah oo gaar ah 30 daqiiqo|Qorshe qoran oo leh tallaabooyinkaaga xiga",
+    pkgStandardName: "Caadi",
+    pkgStandardPrice: "€69",
+    pkgStandardItems: "Kulan online ah oo gaar ah 30 daqiiqo|Qorshe qoran oo leh tallaabooyinkaaga xiga|14 maalmood oo taageero WhatsApp ah",
+    pkgPremiumName: "Premium",
+    pkgPremiumPrice: "€89",
+    pkgPremiumItems: "Kulan online ah oo gaar ah 30 daqiiqo|Qorshe qoran oo leh tallaabooyinkaaga xiga|30 maalmood oo taageero WhatsApp ah|Taageero wareysiga iyo la-qabsiga|Taageero imtixaanka Ingiriisiga (kheyraad bilaash ah oo OET iyo IELTS)|Caawimaad guuritaan: hay'adaha shaqaalaysiinta ee bilaashka u ah kalkaaliyeyaasha, guryaha u dhow isbitaalka iyo talooyin gaadiid",
+    consultWhatsAppNote: "Taageerada WhatsApp: waxaan ka jawaabaa hal saac oo go'an maalin kasta, jawaabna waxaad heleysaa 3 maalmood gudahood.",
+    consultHowTitle: "Sida Ay U Shaqeyso",
+    consultHowItems: "Dooro xirmadaada oo bixi lacagta|Ii soo dir caddaynta lacag-bixinta|Waxaan qabaneynaa kulankaaga online ah ee 30 daqiiqo",
+    consultRulesTitle: "Waa In Aad Ogaataa",
+    consultRulesItems: "Ma qorno CV|Shaqo lama dammaanad qaado – go'aanka shaqaalaysiinta waa kan loo shaqeeyaha|Hago iyo waxbarasho oo kaliya – ma aha talo caafimaad ama sharci",
 
     // Career Paths Page
     careerPathsPageTitle: "Waddooyinka Shaqada ee Kalkaalinta",
@@ -285,10 +337,13 @@ export const translations = {
     signIn: "تسجيل الدخول",
     getStarted: "ابدأ الآن",
     signOut: "تسجيل الخروج",
+    consultation: "الاستشارة",
+    brandName: "Arab Nurse Mentor",
 
     // Hero
-    heroTitle: "دعم الممرضين وطلاب التمريض في جميع أنحاء العالم",
-    heroDescription: "إرشادات عملية ودعم القيادة ومجتمع تمريض مهني بناه ممرضون للممرضين.",
+    heroTitle: "طريقك للتمريض في إيرلندا… بلغتك",
+    heroDescription: "استشارة فردية مع آشا، ممرضة أورام بخبرة ١٦ سنة في الخليج وإيرلندا. خطوات واضحة للتسجيل وامتحان الإنجليزي والمقابلات والانتقال.",
+    seePackages: "شوف الباقات",
     exploreGuidance: "استكشف الإرشادات",
     joinCommunity: "انضم للمجتمع",
 
@@ -321,8 +376,8 @@ export const translations = {
     startDiscussion: "ابدأ مناقشة",
 
     // Authority Section
-    authorityTitle: "بناه ممرضون للممرضين",
-    authorityDesc: "تم إنشاء وصيانة GlobalNurse من قبل محترفي تمريض ذوي خبرة ملتزمون بدعم مجتمع التمريض العالمي.",
+    authorityTitle: "من ممرضة مشت الطريق قبلك",
+    authorityDesc: "تدير آشا هذه الصفحة، وهي ممرضة انتقلت من الخليج إلى إيرلندا. تساعد الممرضات والممرضين العرب على نفس الطريق بإرشاد واضح وصادق.",
     learnMore: "تعرف على المزيد حول آشا",
     expertGuidance: "إرشادات الخبراء",
     expertGuidanceDesc: "موارد قائمة على الأدلة من محترفين ذوي خبرة",
@@ -332,8 +387,8 @@ export const translations = {
     continuousSupportDesc: "تحديثات منتظمة وتطوير مهني مستمر",
 
     // Footer
-    footerBrandTitle: "منصة التمريض",
-    footerBrandDesc: "دعم الممرضين وطلاب التمريض في جميع أنحاء العالم من خلال التوجيه المهني ودعم القيادة ومجتمع موثوق.",
+    footerBrandTitle: "Arab Nurse Mentor",
+    footerBrandDesc: "إرشاد صادق وعملي للممرضات والممرضين العرب اللي يبون يشتغلون في إيرلندا.",
     footerGuidance: "إرشادات",
     footerCommunity: "المجتمع",
     footerJoinCommunity: "انضم إلى المجتمع",
@@ -343,8 +398,31 @@ export const translations = {
     footerDisclaimer: "إخلاء المسؤولية",
     footerPrivacy: "سياسة الخصوصية",
     footerTerms: "الشروط والأحكام",
-    footerCopyright: "منصة التمريض. جميع الحقوق محفوظة.",
-    footerEducational: "محتوى تعليمي فقط - وليس نصيحة طبية.",
+    footerCopyright: "Arab Nurse Mentor. جميع الحقوق محفوظة.",
+    footerEducational: "إرشاد وتعليم فقط - وليس نصيحة طبية أو قانونية.",
+
+    // Consultation Page
+    consultPageTitle: "استشارة فردية للممرضات والممرضين المنتقلين إلى إيرلندا",
+    consultPageDesc: "كل باقة تبدأ بجلسة أونلاين ٣٠ دقيقة مع آشا. واختار كم دعم تبي بعدها.",
+    consultSeatsNote: "١٥ شخص فقط في كل دفعة، والحجز حسب ترتيب الدفع.",
+    consultPopular: "الأشمل",
+    consultBookBtn: "احجز الحين",
+    consultBookingSoon: "الحجز يفتح قريبًا",
+    consultMessageMe: "عندك سؤال؟ راسلني على تيك توك",
+    pkgBasicName: "الأساسية",
+    pkgBasicPrice: "€49",
+    pkgBasicItems: "جلسة فردية أونلاين ٣٠ دقيقة|خطة مكتوبة فيها خطواتك الجاية",
+    pkgStandardName: "المتوسطة",
+    pkgStandardPrice: "€69",
+    pkgStandardItems: "جلسة فردية أونلاين ٣٠ دقيقة|خطة مكتوبة فيها خطواتك الجاية|دعم على الواتساب ١٤ يوم",
+    pkgPremiumName: "المميزة",
+    pkgPremiumPrice: "€89",
+    pkgPremiumItems: "جلسة فردية أونلاين ٣٠ دقيقة|خطة مكتوبة فيها خطواتك الجاية|دعم على الواتساب ٣٠ يوم|مساعدة في المقابلات والتأقلم|دعم امتحان الإنجليزي (مصادر مجانية لامتحاني OET وIELTS)|مساعدة الانتقال: أسماء وكالات توظيف مجانية للممرضين، ونصائح عن السكن القريب من المستشفى والمواصلات",
+    consultWhatsAppNote: "دعم الواتساب: أرد في ساعة محددة كل يوم، ويوصلك الرد خلال ٣ أيام.",
+    consultHowTitle: "كيف تحجز",
+    consultHowItems: "اختر باقتك وادفع|أرسل لي إثبات الدفع|نحدد موعد جلستك الأونلاين ٣٠ دقيقة",
+    consultRulesTitle: "مهم تعرفه",
+    consultRulesItems: "ما فيه كتابة سيرة ذاتية|ما فيه ضمان وظيفة، قرار التوظيف عند جهة العمل|إرشاد وتعليم فقط، وليس نصيحة طبية أو قانونية",
 
     // Career Paths Page
     careerPathsPageTitle: "مسارات الوظائف في التمريض",
