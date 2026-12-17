@@ -96,7 +96,7 @@ export default function Header() {
           {/* Logo */}
           <Link
             href="/"
-            className="flex items-center gap-2 text-white font-bold text-xl hover:opacity-90 transition"
+            className="flex items-center gap-2 text-white font-bold text-base sm:text-lg md:text-xl whitespace-nowrap hover:opacity-90 transition"
           >
             <Icons.Globe />
             <span>{t('brandName')}</span>
