@@ -19,9 +19,9 @@ export default function ConsultationPackages() {
   const isRtl = lang === "ar";
 
   const packages = [
-    { id: "basic", name: t("pkgBasicName"), tag: t("pkgBasicTag"), price: t("pkgBasicPrice"), items: t("pkgBasicItems"), link: PAYMENT_LINKS.basic, featured: false },
-    { id: "standard", name: t("pkgStandardName"), tag: t("pkgStandardTag"), price: t("pkgStandardPrice"), items: t("pkgStandardItems"), link: PAYMENT_LINKS.standard, featured: false },
-    { id: "premium", name: t("pkgPremiumName"), tag: t("pkgPremiumTag"), price: t("pkgPremiumPrice"), items: t("pkgPremiumItems"), link: PAYMENT_LINKS.premium, featured: true },
+    { id: "basic", name: t("pkgBasicName"), tag: t("pkgBasicTag"), price: t("pkgBasicPrice"), regular: t("pkgBasicRegular"), items: t("pkgBasicItems"), link: PAYMENT_LINKS.basic, featured: false },
+    { id: "standard", name: t("pkgStandardName"), tag: t("pkgStandardTag"), price: t("pkgStandardPrice"), regular: t("pkgStandardRegular"), items: t("pkgStandardItems"), link: PAYMENT_LINKS.standard, featured: false },
+    { id: "premium", name: t("pkgPremiumName"), tag: t("pkgPremiumTag"), price: t("pkgPremiumPrice"), regular: t("pkgPremiumRegular"), items: t("pkgPremiumItems"), link: PAYMENT_LINKS.premium, featured: true },
   ];
 
   return (
@@ -36,6 +36,7 @@ export default function ConsultationPackages() {
           <p className="mt-6 inline-block bg-white border border-teal-200 text-teal-800 text-sm font-medium px-4 py-2 rounded-full">
             {t("consultSeatsNote")}
           </p>
+          <p className="mt-3 text-base font-semibold text-teal-800">{t("consultOfferNote")}</p>
         </div>
       </section>
 
@@ -58,6 +59,9 @@ export default function ConsultationPackages() {
               <p className="mt-1 text-sm text-slate-500">{pkg.tag}</p>
               <p className="mt-2 text-4xl font-bold text-teal-700" dir="ltr">
                 {pkg.price}
+              </p>
+              <p className="mt-1 text-sm text-slate-500">
+                {t("consultFromJan")}: <span dir="ltr">{pkg.regular}</span>
               </p>
               <ul className="mt-6 space-y-3 text-slate-700 flex-1">
                 {splitItems(pkg.items).map((item) => (
