@@ -3,8 +3,8 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "About Asha | Professional Nursing Platform",
-  description: "Learn about Asha - a Senior Staff Nurse with 16+ years of experience dedicated to supporting nurses worldwide.",
+  title: "About Asha Regal | Arab Nurse Mentor",
+  description: "Learn about Asha Regal - a Senior Staff Nurse with 16+ years of experience dedicated to supporting nurses worldwide.",
 };
 
 type AboutPageProps = {
@@ -23,7 +23,7 @@ export default async function AboutPage({ searchParams }: AboutPageProps) {
       <section className="bg-linear-to-br from-teal-50 to-slate-50 py-16">
         <div className="max-w-4xl mx-auto px-6 text-center">
           <h1 className="text-4xl md:text-5xl font-semibold text-teal-900">
-            About Asha
+            About Asha Regal
           </h1>
           <p className="mt-4 text-lg text-slate-600">
             Meet the founder and mission behind this nursing platform
@@ -38,7 +38,7 @@ export default async function AboutPage({ searchParams }: AboutPageProps) {
           <div className="md:col-span-1">
             <div className="sticky top-20 bg-slate-50 rounded-xl p-8 border border-slate-200 text-center">
               <div className="w-24 h-24 mx-auto mb-4 rounded-full bg-linear-to-br from-teal-400 to-teal-600 flex items-center justify-center text-5xl">🏥</div>
-              <h2 className="text-xl font-semibold text-slate-900">Asha</h2>
+              <h2 className="text-xl font-semibold text-slate-900">Asha Regal</h2>
               <p className="text-sm text-teal-600 font-medium mt-1">
                 Senior Staff Nurse
               </p>
@@ -63,7 +63,7 @@ export default async function AboutPage({ searchParams }: AboutPageProps) {
           <div className="md:col-span-2 prose prose-slate max-w-none">
             <h2>My Story</h2>
             <p>
-              I&apos;m Asha, a Senior Staff Nurse with over 16 years of experience in pediatric and adult oncology nursing, and leadership roles. I am an international nurse, having worked across the Gulf and Europe, and a proud mother of four.
+              I&apos;m Asha Regal, a Senior Staff Nurse with over 16 years of experience in pediatric and adult oncology nursing, and leadership roles. I am an international nurse, having worked across the Gulf and Europe, and a proud mother of four.
             </p>
 
             <h3>My Passion for Nursing</h3>
