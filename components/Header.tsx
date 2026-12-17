@@ -86,7 +86,6 @@ export default function Header() {
 
   const languages = [
     { code: "en" as LangCode, label: "English" },
-    { code: "so" as LangCode, label: "Somali" },
     { code: "ar" as LangCode, label: "Arabic" },
   ];
 

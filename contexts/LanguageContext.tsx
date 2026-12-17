@@ -20,7 +20,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   // Initialize from localStorage on mount
   useEffect(() => {
     const stored = localStorage.getItem(STORAGE_KEY);
-    if (stored === 'so' || stored === 'ar') {
+    if (stored === 'ar') {
       setLanguageState(stored);
     }
     setMounted(true);
