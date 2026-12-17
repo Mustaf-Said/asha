@@ -37,7 +37,7 @@ export default async function AboutPage({ searchParams }: AboutPageProps) {
           {/* Sidebar - Profile */}
           <div className="md:col-span-1">
             <div className="sticky top-20 bg-slate-50 rounded-xl p-8 border border-slate-200 text-center">
-              <div className="w-24 h-24 mx-auto mb-4 rounded-full bg-linear-to-br from-teal-400 to-teal-600 flex items-center justify-center text-5xl">🏥</div>
+              <Image src="/asha-regal.jpg" alt="Asha Regal" width={160} height={160} priority className="w-32 h-32 mx-auto mb-4 rounded-full object-cover object-top ring-4 ring-teal-100" />
               <h2 className="text-xl font-semibold text-slate-900">Asha Regal</h2>
               <p className="text-sm text-teal-600 font-medium mt-1">
                 Senior Staff Nurse
