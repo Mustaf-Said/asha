@@ -19,9 +19,9 @@ export default function ConsultationPackages() {
   const isRtl = lang === "ar";
 
   const packages = [
-    { id: "basic", name: t("pkgBasicName"), price: t("pkgBasicPrice"), items: t("pkgBasicItems"), link: PAYMENT_LINKS.basic, featured: false },
-    { id: "standard", name: t("pkgStandardName"), price: t("pkgStandardPrice"), items: t("pkgStandardItems"), link: PAYMENT_LINKS.standard, featured: false },
-    { id: "premium", name: t("pkgPremiumName"), price: t("pkgPremiumPrice"), items: t("pkgPremiumItems"), link: PAYMENT_LINKS.premium, featured: true },
+    { id: "basic", name: t("pkgBasicName"), tag: t("pkgBasicTag"), price: t("pkgBasicPrice"), items: t("pkgBasicItems"), link: PAYMENT_LINKS.basic, featured: false },
+    { id: "standard", name: t("pkgStandardName"), tag: t("pkgStandardTag"), price: t("pkgStandardPrice"), items: t("pkgStandardItems"), link: PAYMENT_LINKS.standard, featured: false },
+    { id: "premium", name: t("pkgPremiumName"), tag: t("pkgPremiumTag"), price: t("pkgPremiumPrice"), items: t("pkgPremiumItems"), link: PAYMENT_LINKS.premium, featured: true },
   ];
 
   return (
@@ -55,6 +55,7 @@ export default function ConsultationPackages() {
                 </span>
               )}
               <h2 className="text-xl font-semibold text-slate-900">{pkg.name}</h2>
+              <p className="mt-1 text-sm text-slate-500">{pkg.tag}</p>
               <p className="mt-2 text-4xl font-bold text-teal-700" dir="ltr">
                 {pkg.price}
               </p>
