@@ -7,20 +7,20 @@ const featuredGuidance = [
   {
     titleKey: "careerPathsTitle" as const,
     descKey: "careerPathsDesc" as const,
-    href: "/guidance/career-paths",
-    image: "/images/featuredGuinense/guidance-career.png",
+    href: "/guidance/nmbi-registration-decision-letter",
+    image: "/images/articles/step2.jpg",
   },
   {
     titleKey: "internationalArticleTitle" as const,
     descKey: "internationalArticleDesc" as const,
-    href: "/guidance/international-nursing",
-    image: "/images/featuredGuinense/International-Nursing.png",
+    href: "/guidance/stamp-4-and-part-time-work",
+    image: "/images/articles/jobs.jpg",
   },
   {
     titleKey: "wellbeingArticleTitle" as const,
     descKey: "wellbeingArticleDesc" as const,
-    href: "/guidance/wellbeing",
-    image: "/images/featuredGuinense/guidance-wellbeing.png",
+    href: "/guidance/first-month-in-ireland-checklist",
+    image: "/images/articles/life.jpg",
   },
 ];
 

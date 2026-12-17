@@ -31,6 +31,16 @@ export const translations = {
 
     // Categories
     categoriesTitle: "Explore by Category",
+    topicPath: "The Path to Ireland",
+    topicPathDesc: "Step by step: English test, NMBI, aptitude test, job and pay",
+    topicEnglish: "English Tests",
+    topicEnglishDesc: "OET or IELTS: the scores you need and how to prepare",
+    topicJobs: "Jobs & Interviews",
+    topicJobsDesc: "Your CV, interviews, work permit and Stamp 4",
+    topicLife: "Life in Ireland",
+    topicLifeDesc: "Housing, transport and your first month",
+    topicLeadership: "Leadership & Wellbeing",
+    topicLeadershipDesc: "Grow as a nurse and look after yourself abroad",
     nursingStudents: "Nursing Students",
     nursingStudentsDesc: "Essential resources for nursing education",
     careerDevelopment: "Career Development",
@@ -44,12 +54,12 @@ export const translations = {
 
     // Featured Guidance
     featuredGuidanceTitle: "Featured Guidance",
-    careerPathsTitle: "Career Paths & Specializations in Nursing",
-    careerPathsDesc: "Explore different nursing career paths, specializations, required qualifications, and how to plan your professional growth.",
-    internationalArticleTitle: "International Nursing: How to Work Abroad as a Nurse",
-    internationalArticleDesc: "Explore career paths, job opportunities, CV tips, and long-term professional growth.",
-    wellbeingArticleTitle: "Burnout Prevention & Wellbeing for Nurses",
-    wellbeingArticleDesc: "Learn how to recognize burnout, manage stress, and build a sustainable nursing career without sacrificing your wellbeing.",
+    careerPathsTitle: "NMBI Registration and Your Decision Letter",
+    careerPathsDesc: "How registration with NMBI works, what the Decision Letter means, and what comes next.",
+    internationalArticleTitle: "After 21 Months: Stamp 4 and Part-Time Work",
+    internationalArticleDesc: "What Stamp 4 gives you, when you can apply, and how part-time hours work.",
+    wellbeingArticleTitle: "Your First Month in Ireland",
+    wellbeingArticleDesc: "Housing, your immigration card, PPS number, bank account and transport.",
 
     // Community Preview
     communityPreviewTitle: "Join the Conversation",
@@ -205,6 +215,16 @@ export const translations = {
 
     // Categories
     categoriesTitle: "Baadh Qaybaha",
+    topicPath: "Jidka Ireland",
+    topicPathDesc: "Tallaabo tallaabo: imtixaanka Ingiriisiga, NMBI, imtixaanka aptitude, shaqo iyo mushahar",
+    topicEnglish: "Imtixaannada Ingiriisiga",
+    topicEnglishDesc: "OET ama IELTS: dhibcaha loo baahan yahay iyo sida loo diyaargaroobo",
+    topicJobs: "Shaqo iyo Wareysiyo",
+    topicJobsDesc: "CV-gaaga, wareysiyada, ogolaanshaha shaqada iyo Stamp 4",
+    topicLife: "Nolosha Ireland",
+    topicLifeDesc: "Guri, gaadiid iyo bishaada ugu horreysa",
+    topicLeadership: "Hoggaamin iyo Caafimaad",
+    topicLeadershipDesc: "Kobci kalkaaliye ahaan oo is daryeel dibadda",
     nursingStudents: "Ardayda Kalkaaliyaha",
     nursingStudentsDesc: "Kheyraadka muhiimka ah ee waxbarashada kalkaaliyaha",
     careerDevelopment: "Horumarinta Shaqada",
@@ -218,12 +238,12 @@ export const translations = {
 
     // Featured Guidance
     featuredGuidanceTitle: "Hagaha Muhiimka ah",
-    careerPathsTitle: "Waddooyinka Shaqada & Takhasusyada Kalkaalinta",
-    careerPathsDesc: "Baadh waddooyinka shaqada kalkaaliyaha, takhasusyada, shahaadooyinka loo baahan yahay, iyo sida loo qorsheynayo kobcinta xirfaddaada.",
-    internationalArticleTitle: "Kalkaalinta Caalamiga ah: Sida Dibadda Looga Shaqeeyo Kalkaaliye",
-    internationalArticleDesc: "Baadh waddooyinka shaqada, fursadaha shaqada, talooyinka CV-ga, iyo kobcinta xirfadda muddo dheer.",
-    wellbeingArticleTitle: "Ka Hortagga Daalka & Caafimaadka Kalkaaliyeyaasha",
-    wellbeingArticleDesc: "Baro sida loo garto daalka, maaraynta walbahaarka, iyo dhisidda shaqo kalkaaliye oo waara iyada oo aan la hurin caafimaadkaaga.",
+    careerPathsTitle: "Diiwaangelinta NMBI iyo Warqadda Go'aanka",
+    careerPathsDesc: "Sida diiwaangelinta NMBI u shaqeyso, waxa Warqadda Go'aanku ka dhigan tahay, iyo waxa xiga.",
+    internationalArticleTitle: "Kadib 21 Bilood: Stamp 4 iyo Shaqo Waqti-dhiman",
+    internationalArticleDesc: "Waxa Stamp 4 ku siiso, goorta aad codsan karto, iyo sida saacadaha waqti-dhimanka u shaqeeyaan.",
+    wellbeingArticleTitle: "Bishaada Ugu Horreysa ee Ireland",
+    wellbeingArticleDesc: "Guri, kaarka socdaalka, lambarka PPS, akoon bangi iyo gaadiid.",
 
     // Community Preview
     communityPreviewTitle: "Ku biir Wadahadallada",
@@ -379,6 +399,16 @@ export const translations = {
 
     // Categories
     categoriesTitle: "استكشف حسب الفئة",
+    topicPath: "الطريق إلى إيرلندا",
+    topicPathDesc: "خطوة بخطوة: امتحان الإنجليزي، NMBI، اختبار الكفاءة، الشغل والراتب",
+    topicEnglish: "امتحانات الإنجليزي",
+    topicEnglishDesc: "OET أو IELTS: الدرجات المطلوبة وطريقة التحضير",
+    topicJobs: "الشغل والمقابلات",
+    topicJobsDesc: "السيرة الذاتية، المقابلات، تصريح العمل وستامب ٤",
+    topicLife: "الحياة في إيرلندا",
+    topicLifeDesc: "السكن والمواصلات وأول شهر لك",
+    topicLeadership: "القيادة والراحة النفسية",
+    topicLeadershipDesc: "تطوّري كممرضة واهتمي بنفسك في الغربة",
     nursingStudents: "طلاب التمريض",
     nursingStudentsDesc: "موارد أساسية لتعليم التمريض",
     careerDevelopment: "التطوير المهني",
@@ -392,12 +422,12 @@ export const translations = {
 
     // Featured Guidance
     featuredGuidanceTitle: "إرشادات مميزة",
-    careerPathsTitle: "المسارات المهنية والتخصصات في التمريض",
-    careerPathsDesc: "استكشف مسارات التمريض المختلفة والتخصصات والمؤهلات المطلوبة وكيفية التخطيط لنموك المهني.",
-    internationalArticleTitle: "التمريض الدولي: كيف تعمل في الخارج كممرض",
-    internationalArticleDesc: "استكشف المسارات المهنية وفرص العمل ونصائح السيرة الذاتية والنمو المهني طويل الأجل.",
-    wellbeingArticleTitle: "الوقاية من الإرهاق والرفاهية للممرضين",
-    wellbeingArticleDesc: "تعلم كيفية التعرف على الإرهاق وإدارة التوتر وبناء مهنة تمريض مستدامة دون التضحية برفاهيتك.",
+    careerPathsTitle: "التسجيل في NMBI ورسالة القرار",
+    careerPathsDesc: "كيف يتم التسجيل في NMBI، وماذا تعني رسالة القرار، وما الخطوة التالية.",
+    internationalArticleTitle: "بعد ٢١ شهر: ستامب ٤ والدوام الجزئي",
+    internationalArticleDesc: "ماذا يعطيك ستامب ٤، ومتى تقدرين تقدمين عليه، وكيف يكون الدوام الجزئي.",
+    wellbeingArticleTitle: "أول شهر لك في إيرلندا",
+    wellbeingArticleDesc: "السكن، بطاقة الإقامة، رقم PPS، الحساب البنكي والمواصلات.",
 
     // Community Preview
     communityPreviewTitle: "انضم إلى المحادثة",

@@ -26,11 +26,11 @@ export default function Footer() {
             {t('footerGuidance')}
           </h4>
           <ul className="space-y-2 text-sm">
-            <li><Link href="/guidance?category=nursing-students" className="hover:text-white">{t('nursingStudents')}</Link></li>
-            <li><Link href="/guidance?category=career-development" className="hover:text-white">{t('careerDevelopment')}</Link></li>
-            <li><Link href="/guidance?category=leadership" className="hover:text-white">{t('leadership')}</Link></li>
-            <li><Link href="/guidance?category=wellbeing" className="hover:text-white">{t('wellbeing')}</Link></li>
-            <li><Link href="/guidance?category=international-nursing" className="hover:text-white">{t('internationalNursing')}</Link></li>
+            <li><Link href="/guidance?category=path-to-ireland" className="hover:text-white">{t('topicPath')}</Link></li>
+            <li><Link href="/guidance?category=english-tests" className="hover:text-white">{t('topicEnglish')}</Link></li>
+            <li><Link href="/guidance?category=jobs-and-interviews" className="hover:text-white">{t('topicJobs')}</Link></li>
+            <li><Link href="/guidance?category=life-in-ireland" className="hover:text-white">{t('topicLife')}</Link></li>
+            <li><Link href="/guidance?category=leadership-wellbeing" className="hover:text-white">{t('topicLeadership')}</Link></li>
           </ul>
         </div>
 

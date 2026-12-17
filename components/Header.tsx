@@ -8,11 +8,11 @@ import { useTranslations } from "@/lib/translations";
 import { useLanguage, LangCode } from "@/contexts/LanguageContext";
 
 const guidanceCategories = [
-  { title: "Nursing Students", slug: "nursing-students", icon: "👨‍🎓" },
-  { title: "Career Development", slug: "career", icon: "💼" },
-  { title: "Leadership", slug: "leadership", icon: "👥" },
-  { title: "Wellbeing", slug: "wellbeing", icon: "🧘" },
-  { title: "International Nursing", slug: "international-nursing", icon: "🌍" },
+  { titleKey: "topicPath" as const, slug: "path-to-ireland", icon: "🇮🇪" },
+  { titleKey: "topicEnglish" as const, slug: "english-tests", icon: "📝" },
+  { titleKey: "topicJobs" as const, slug: "jobs-and-interviews", icon: "💼" },
+  { titleKey: "topicLife" as const, slug: "life-in-ireland", icon: "🏠" },
+  { titleKey: "topicLeadership" as const, slug: "leadership-wellbeing", icon: "🌱" },
 ];
 
 // Icon components
@@ -118,7 +118,7 @@ export default function Header() {
               </button>
 
               {desktopGuidanceOpen && (
-                <div className="absolute text-[13px] left-0 top-full mt-1 w-30 bg-white border border-slate-200 rounded-xl shadow-xl p-2 z-50">
+                <div className="absolute text-[13px] left-0 top-full mt-1 w-60 bg-white border border-slate-200 rounded-xl shadow-xl p-2 z-50">
                   {guidanceCategories.map((cat) => (
                     <Link
                       key={cat.slug}
@@ -129,7 +129,7 @@ export default function Header() {
                       className="flex items-center gap-2 px-4 py-3 rounded-lg transition text-slate-700 hover:bg-slate-100"
                     >
                       {/* <span>{cat.icon}</span> */}
-                      {cat.title}
+                      {t(cat.titleKey)}
                     </Link>
                   ))}
                 </div>
@@ -321,7 +321,7 @@ export default function Header() {
                         className="flex items-center gap-2 px-3 py-2 rounded-lg transition text-white hover:bg-teal-500"
                       >
                         <span>{cat.icon}</span>
-                        {cat.title}
+                        {t(cat.titleKey)}
                       </Link>
                     ))}
                   </div>

@@ -4,7 +4,7 @@ import { groq } from "next-sanity";
    Categories
 ---------------------------------- */
 export const categoriesQuery = groq`
-  *[_type == "category"] | order(title asc) {
+  *[_type == "category" && count(*[_type == "article" && references(^._id)]) > 0] | order(title asc) {
     _id,
     title,
     "slug": slug.current
