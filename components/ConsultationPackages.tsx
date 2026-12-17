@@ -24,9 +24,9 @@ export default function ConsultationPackages() {
   const offerActive = new Date() < OFFER_ENDS;
 
   const packages = [
-    { id: "basic", name: t("pkgBasicName"), tag: t("pkgBasicTag"), price: offerActive ? t("pkgBasicPrice") : t("pkgBasicRegular"), regular: t("pkgBasicRegular"), items: t("pkgBasicItems"), link: PAYMENT_LINKS.basic, featured: false },
-    { id: "standard", name: t("pkgStandardName"), tag: t("pkgStandardTag"), price: offerActive ? t("pkgStandardPrice") : t("pkgStandardRegular"), regular: t("pkgStandardRegular"), items: t("pkgStandardItems"), link: PAYMENT_LINKS.standard, featured: false },
-    { id: "premium", name: t("pkgPremiumName"), tag: t("pkgPremiumTag"), price: offerActive ? t("pkgPremiumPrice") : t("pkgPremiumRegular"), regular: t("pkgPremiumRegular"), items: t("pkgPremiumItems"), link: PAYMENT_LINKS.premium, featured: true },
+    { id: "basic", name: t("pkgBasicName"), tag: t("pkgBasicTag"), price: offerActive ? t("pkgBasicPrice") : t("pkgBasicRegular"), priceAed: offerActive ? t("pkgBasicPriceAed") : t("pkgBasicRegularAed"), regular: t("pkgBasicRegular"), regularAed: t("pkgBasicRegularAed"), items: t("pkgBasicItems"), link: PAYMENT_LINKS.basic, featured: false },
+    { id: "standard", name: t("pkgStandardName"), tag: t("pkgStandardTag"), price: offerActive ? t("pkgStandardPrice") : t("pkgStandardRegular"), priceAed: offerActive ? t("pkgStandardPriceAed") : t("pkgStandardRegularAed"), regular: t("pkgStandardRegular"), regularAed: t("pkgStandardRegularAed"), items: t("pkgStandardItems"), link: PAYMENT_LINKS.standard, featured: false },
+    { id: "premium", name: t("pkgPremiumName"), tag: t("pkgPremiumTag"), price: offerActive ? t("pkgPremiumPrice") : t("pkgPremiumRegular"), priceAed: offerActive ? t("pkgPremiumPriceAed") : t("pkgPremiumRegularAed"), regular: t("pkgPremiumRegular"), regularAed: t("pkgPremiumRegularAed"), items: t("pkgPremiumItems"), link: PAYMENT_LINKS.premium, featured: true },
   ];
 
   return (
@@ -64,12 +64,13 @@ export default function ConsultationPackages() {
               )}
               <h2 className="text-xl font-semibold text-slate-900">{pkg.name}</h2>
               <p className="mt-1 text-sm text-slate-500">{pkg.tag}</p>
-              <p className="mt-2 text-4xl font-bold text-teal-700" dir="ltr">
-                {pkg.price}
+              <p className="mt-2 flex items-baseline gap-2">
+                <span className="text-4xl font-bold text-teal-700" dir="ltr">{pkg.price}</span>
+                <span className="text-base text-slate-500">{pkg.priceAed}</span>
               </p>
               {offerActive && (
                 <p className="mt-1 text-sm text-slate-500">
-                  {t("consultFromJan")}: <span dir="ltr">{pkg.regular}</span>
+                  {t("consultFromJan")}: <span dir="ltr">{pkg.regular}</span> ({pkg.regularAed})
                 </p>
               )}
               <ul className="mt-6 space-y-3 text-slate-700 flex-1">
@@ -98,7 +99,8 @@ export default function ConsultationPackages() {
           ))}
         </div>
 
-        <p className="mt-8 text-center text-sm text-slate-600">{t("consultWhatsAppNote")}</p>
+        <p className="mt-8 text-center text-sm text-slate-600">{t("consultAedNote")}</p>
+        <p className="mt-2 text-center text-sm text-slate-600">{t("consultWhatsAppNote")}</p>
       </section>
 
       {/* How it works + Good to know */}
