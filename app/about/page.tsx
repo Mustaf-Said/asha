@@ -126,7 +126,7 @@ export default async function AboutPage({ searchParams }: AboutPageProps) {
               Ready to Start Your Journey?
             </h3>
             <p className="text-slate-600 mb-6">
-              Explore our guidance articles, join our community, or browse our professional resources.
+              Explore our guidance articles or join our community.
             </p>
             <div className="flex flex-wrap gap-4">
               <Link
@@ -140,12 +140,6 @@ export default async function AboutPage({ searchParams }: AboutPageProps) {
                 className="border border-teal-600 text-teal-600 px-6 py-3 rounded-lg font-medium hover:bg-teal-50 transition"
               >
                 Join Community
-              </Link>
-              <Link
-                href="/shop"
-                className="border border-slate-300 text-slate-700 px-6 py-3 rounded-lg font-medium hover:bg-slate-100 transition"
-              >
-                Browse Shop
               </Link>
             </div>
           </div>

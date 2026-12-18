@@ -40,10 +40,6 @@ export default async function sitemap() {
       url: `${SITE_URL}/community`,
       lastModified: new Date(),
     },
-    {
-      url: `${SITE_URL}/shop`,
-      lastModified: new Date(),
-    },
     ...articleUrls,
   ];
 }
