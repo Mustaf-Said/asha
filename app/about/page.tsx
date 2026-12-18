@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "About Asha Regal | Arab Nurse Mentor",
-  description: "Learn about Asha Regal - a Senior Staff Nurse with 16+ years of experience dedicated to supporting nurses worldwide.",
+  description: "Learn about Asha Regal - a Senior Enhanced Staff Nurse with 16+ years of experience dedicated to supporting nurses worldwide.",
 };
 
 type AboutPageProps = {
@@ -40,7 +40,7 @@ export default async function AboutPage({ searchParams }: AboutPageProps) {
               <Image src="/asha-regal.jpg" alt="Asha Regal" width={160} height={160} priority className="w-32 h-32 mx-auto mb-4 rounded-full object-cover object-top ring-4 ring-teal-100" />
               <h2 className="text-xl font-semibold text-slate-900">Asha Regal</h2>
               <p className="text-sm text-teal-600 font-medium mt-1">
-                Senior Staff Nurse
+                Senior Enhanced Staff Nurse
               </p>
               <div className="mt-6 pt-6 border-t border-slate-200 space-y-3 text-sm text-slate-600">
                 <div>
@@ -63,7 +63,7 @@ export default async function AboutPage({ searchParams }: AboutPageProps) {
           <div className="md:col-span-2 prose prose-slate max-w-none">
             <h2>My Story</h2>
             <p>
-              I&apos;m Asha Regal, a Senior Staff Nurse with over 16 years of experience in pediatric, adult, and oncology nursing, and leadership roles. I am an international nurse, having worked across the Gulf and Europe.
+              I&apos;m Asha Regal, a Senior Enhanced Staff Nurse with over 16 years of experience in pediatric, adult, and oncology nursing, and leadership roles. I am an international nurse, having worked across the Gulf and Europe.
             </p>
 
             <h3>My Passion for Nursing</h3>
