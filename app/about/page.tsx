@@ -63,7 +63,7 @@ export default async function AboutPage({ searchParams }: AboutPageProps) {
           <div className="md:col-span-2 prose prose-slate max-w-none">
             <h2>My Story</h2>
             <p>
-              I&apos;m Asha Regal, a Senior Staff Nurse with over 16 years of experience in pediatric and adult oncology nursing, and leadership roles. I am an international nurse, having worked across the Gulf and Europe, and a proud mother of four.
+              I&apos;m Asha Regal, a Senior Staff Nurse with over 16 years of experience in pediatric and adult oncology nursing, and leadership roles. I am an international nurse, having worked across the Gulf and Europe.
             </p>
 
             <h3>My Passion for Nursing</h3>
