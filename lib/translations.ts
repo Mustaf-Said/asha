@@ -23,8 +23,8 @@ export const translations = {
     brandName: "Arab Nurse Mentor",
 
     // Hero
-    heroTitle: "Your Path to Nursing in Ireland, in Arabic",
-    heroDescription: "1:1 guidance from Asha, an oncology nurse with 16 years of experience in the Gulf and Ireland. Clear steps for registration, English exams, interviews and moving.",
+    heroTitle: "Your Path to Nursing in Ireland",
+    heroDescription: "1:1 guidance from Asha, a pediatric, adult and oncology nurse with 16 years of experience in the Gulf and Ireland. Clear steps for registration, English exams, interviews and moving.",
     seePackages: "See Packages",
     exploreGuidance: "Explore Guidance",
     joinCommunity: "Join Community",
@@ -229,8 +229,8 @@ export const translations = {
     brandName: "Arab Nurse Mentor",
 
     // Hero
-    heroTitle: "Jidkaaga Kalkaalinta Ireland, Luqaddaada",
-    heroDescription: "Hago gaar ah oo Asha ka timaada, kalkaaliye kansarka oo 16 sano khibrad ku leh Khaliijka iyo Ireland. Tallaabooyin cad oo diiwaangelinta, imtixaanka Ingiriisiga, wareysiyada iyo guuritaanka ah.",
+    heroTitle: "Jidkaaga Kalkaalinta Ireland",
+    heroDescription: "Hago gaar ah oo Asha ka timaada, kalkaaliye carruurta, dadka waaweyn iyo kansarka oo 16 sano khibrad ku leh Khaliijka iyo Ireland. Tallaabooyin cad oo diiwaangelinta, imtixaanka Ingiriisiga, wareysiyada iyo guuritaanka ah.",
     seePackages: "Eeg Xirmooyinka",
     exploreGuidance: "Baadh Hagaha",
     joinCommunity: "Ku biir Bulshada",
@@ -435,8 +435,8 @@ export const translations = {
     brandName: "Arab Nurse Mentor",
 
     // Hero
-    heroTitle: "طريقك للتمريض في إيرلندا… بلغتك",
-    heroDescription: "استشارة فردية مع آشا، ممرضة أورام بخبرة ١٦ سنة في الخليج وإيرلندا. خطوات واضحة للتسجيل وامتحان الإنجليزي والمقابلات والانتقال.",
+    heroTitle: "طريقك للتمريض في إيرلندا",
+    heroDescription: "استشارة فردية مع آشا، ممرضة أطفال وبالغين وأورام بخبرة ١٦ سنة في الخليج وإيرلندا. خطوات واضحة للتسجيل وامتحان الإنجليزي والمقابلات والانتقال.",
     seePackages: "شوف الباقات",
     exploreGuidance: "استكشف الإرشادات",
     joinCommunity: "انضم للمجتمع",
