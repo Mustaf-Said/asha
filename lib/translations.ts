@@ -124,12 +124,12 @@ export const translations = {
     pkgPremiumRegular: "€99",
     pkgPremiumPriceAed: "≈ 375 AED",
     pkgPremiumRegularAed: "≈ 415 AED",
-    pkgPremiumItems: "Everything in Standard|WhatsApp support for 30 days (instead of 14)|Interview and adaptation support|English exam support (free OET and IELTS resources)|Moving help: recruitment agencies that are free for nurses, housing near the hospital and transport tips",
+    pkgPremiumItems: "Everything in Standard|WhatsApp support for 30 days (instead of 14)|CV edit: you send your CV, I improve it, and fix anything you want changed|One 30-minute mock interview|Interview and adaptation support|English exam support (free OET and IELTS resources)|Moving help: recruitment agencies that are free for nurses, housing near the hospital and transport tips",
     consultWhatsAppNote: "WhatsApp support: I answer during one set hour each day, and you get a reply within 3 days.",
     consultHowTitle: "How It Works",
     consultHowItems: "Choose your package and pay|Send me your payment confirmation|We book your 30-minute online session",
     consultRulesTitle: "Good to Know",
-    consultRulesItems: "No CV writing|No job guarantee – the hiring decision is the employer's|Guidance and education only – not medical or legal advice",
+    consultRulesItems: "No job guarantee – the hiring decision is the employer's|Guidance and education only – not medical or legal advice",
 
     // Career Paths Page
     careerPathsPageTitle: "Nursing Career Paths",
@@ -308,12 +308,12 @@ export const translations = {
     pkgPremiumRegular: "€99",
     pkgPremiumPriceAed: "≈ 375 AED",
     pkgPremiumRegularAed: "≈ 415 AED",
-    pkgPremiumItems: "Wax kasta oo ku jira Caadiga|Taageero WhatsApp ah 30 maalmood (halkii 14)|Taageero wareysiga iyo la-qabsiga|Taageero imtixaanka Ingiriisiga (kheyraad bilaash ah oo OET iyo IELTS)|Caawimaad guuritaan: hay'adaha shaqaalaysiinta ee bilaashka u ah kalkaaliyeyaasha, guryaha u dhow isbitaalka iyo talooyin gaadiid",
+    pkgPremiumItems: "Wax kasta oo ku jira Caadiga|Taageero WhatsApp ah 30 maalmood (halkii 14)|Hagaajinta CV: adigu soo dir CV-gaaga, anigu waan hagaajinayaa, waxaanan saxayaa wixii aad rabto in la beddelo|Hal wareysi tababar ah oo 30 daqiiqo ah|Taageero wareysiga iyo la-qabsiga|Taageero imtixaanka Ingiriisiga (kheyraad bilaash ah oo OET iyo IELTS)|Caawimaad guuritaan: hay'adaha shaqaalaysiinta ee bilaashka u ah kalkaaliyeyaasha, guryaha u dhow isbitaalka iyo talooyin gaadiid",
     consultWhatsAppNote: "Taageerada WhatsApp: waxaan ka jawaabaa hal saac oo go'an maalin kasta, jawaabna waxaad heleysaa 3 maalmood gudahood.",
     consultHowTitle: "Sida Ay U Shaqeyso",
     consultHowItems: "Dooro xirmadaada oo bixi lacagta|Ii soo dir caddaynta lacag-bixinta|Waxaan qabaneynaa kulankaaga online ah ee 30 daqiiqo",
     consultRulesTitle: "Waa In Aad Ogaataa",
-    consultRulesItems: "Ma qorno CV|Shaqo lama dammaanad qaado – go'aanka shaqaalaysiinta waa kan loo shaqeeyaha|Hago iyo waxbarasho oo kaliya – ma aha talo caafimaad ama sharci",
+    consultRulesItems: "Shaqo lama dammaanad qaado – go'aanka shaqaalaysiinta waa kan loo shaqeeyaha|Hago iyo waxbarasho oo kaliya – ma aha talo caafimaad ama sharci",
 
     // Career Paths Page
     careerPathsPageTitle: "Waddooyinka Shaqada ee Kalkaalinta",
@@ -492,12 +492,12 @@ export const translations = {
     pkgPremiumRegular: "€99",
     pkgPremiumPriceAed: "≈ ٣٧٥ درهم",
     pkgPremiumRegularAed: "≈ ٤١٥ درهم",
-    pkgPremiumItems: "كل اللي في الباقة المتوسطة|دعم على الواتساب ٣٠ يوم (بدل ١٤)|مساعدة في المقابلات والتأقلم|دعم امتحان الإنجليزي (مصادر مجانية لامتحاني OET وIELTS)|مساعدة الانتقال: أسماء وكالات توظيف مجانية للممرضين، ونصائح عن السكن القريب من المستشفى والمواصلات",
+    pkgPremiumItems: "كل اللي في الباقة المتوسطة|دعم على الواتساب ٣٠ يوم (بدل ١٤)|تعديل السيرة الذاتية: ترسلين سيرتك وأنا أحسّنها، وأعدّل أي شي تبين تغيرينه|مقابلة تجريبية وحدة لمدة ٣٠ دقيقة|مساعدة في المقابلات والتأقلم|دعم امتحان الإنجليزي (مصادر مجانية لامتحاني OET وIELTS)|مساعدة الانتقال: أسماء وكالات توظيف مجانية للممرضين، ونصائح عن السكن القريب من المستشفى والمواصلات",
     consultWhatsAppNote: "دعم الواتساب: أرد في ساعة محددة كل يوم، ويوصلك الرد خلال ٣ أيام.",
     consultHowTitle: "كيف تحجز",
     consultHowItems: "اختر باقتك وادفع|أرسل لي إثبات الدفع|نحدد موعد جلستك الأونلاين ٣٠ دقيقة",
     consultRulesTitle: "مهم تعرفه",
-    consultRulesItems: "ما فيه كتابة سيرة ذاتية|ما فيه ضمان وظيفة، قرار التوظيف عند جهة العمل|إرشاد وتعليم فقط، وليس نصيحة طبية أو قانونية",
+    consultRulesItems: "ما فيه ضمان وظيفة، قرار التوظيف عند جهة العمل|إرشاد وتعليم فقط، وليس نصيحة طبية أو قانونية",
 
     // Career Paths Page
     careerPathsPageTitle: "مسارات الوظائف في التمريض",
