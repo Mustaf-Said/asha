@@ -16,7 +16,6 @@ const PAYMENT_LINKS = {
 // After that, the regular prices show automatically.
 const OFFER_ENDS = new Date("2027-01-01T00:00:00+04:00");
 
-const TIKTOK_URL = "https://www.tiktok.com/@arab.nurse.mentor";
 
 const splitItems = (value: string) => value.split("|").map((item) => item.trim());
 
@@ -163,16 +162,6 @@ export default function ConsultationPackages() {
               ))}
             </ul>
           </div>
-        </div>
-        <div className="mt-12 text-center">
-          <a
-            href={TIKTOK_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block border border-slate-300 px-6 py-3 rounded-lg text-slate-700 hover:bg-slate-100 transition"
-          >
-            {t("consultMessageMe")} <span dir="ltr">@arab.nurse.mentor</span>
-          </a>
         </div>
       </section>
     </div>
