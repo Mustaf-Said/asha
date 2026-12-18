@@ -43,6 +43,7 @@ export default function Footer() {
             <li><Link href="/community" className="hover:text-white">{t('footerJoinCommunity')}</Link></li>
             <li><Link href="/community/rules" className="hover:text-white">{t('footerCommunityGuidelines')}</Link></li>
             <li><Link href="/about" className="hover:text-white">{t('footerAboutFounder')}</Link></li>
+            <li><Link href="/contact" className="hover:text-white">{t('contactNav')}</Link></li>
           </ul>
         </div>
 
