@@ -7,6 +7,10 @@ const nextConfig: NextConfig = {
     return [
       { source: "/shop", destination: "/", permanent: false },
       { source: "/shop/:slug*", destination: "/", permanent: false },
+      // The free community/forum is hidden too (discussions will live inside the paid community later).
+      { source: "/community", destination: "/", permanent: false },
+      { source: "/community/:slug*", destination: "/", permanent: false },
+      { source: "/login", destination: "/", permanent: false },
     ];
   },
   images: {

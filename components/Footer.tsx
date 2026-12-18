@@ -34,14 +34,13 @@ export default function Footer() {
           </ul>
         </div>
 
-        {/* Community */}
+        {/* About */}
         <div>
           <h4 className="text-white font-medium mb-4">
-            {t('footerCommunity')}
+            {t('about')}
           </h4>
           <ul className="space-y-2 text-sm">
-            <li><Link href="/community" className="hover:text-white">{t('footerJoinCommunity')}</Link></li>
-            <li><Link href="/community/rules" className="hover:text-white">{t('footerCommunityGuidelines')}</Link></li>
+            <li><Link href="/consultation" className="hover:text-white">{t('consultation')}</Link></li>
             <li><Link href="/about" className="hover:text-white">{t('footerAboutFounder')}</Link></li>
             <li><Link href="/contact" className="hover:text-white">{t('contactNav')}</Link></li>
           </ul>

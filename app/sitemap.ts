@@ -36,10 +36,6 @@ export default async function sitemap() {
       url: `${SITE_URL}/about`,
       lastModified: new Date(),
     },
-    {
-      url: `${SITE_URL}/community`,
-      lastModified: new Date(),
-    },
     ...articleUrls,
   ];
 }

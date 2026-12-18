@@ -137,17 +137,6 @@ export default function Header() {
             </div>
 
             <Link
-              href="/community"
-              className={`flex items-center gap-2 px-3 py-2 rounded-lg transition font-medium ${pathname === "/community"
-                ? "bg-white/20 text-white"
-                : "text-white hover:bg-white/10"
-                }`}
-            >
-              {/* <Icons.Users /> */}
-              {t('community')}
-            </Link>
-
-            <Link
               href="/consultation"
               className={`px-3 py-2 rounded-lg transition font-medium ${pathname === "/consultation"
                 ? "bg-white/20 text-white"
@@ -248,14 +237,9 @@ export default function Header() {
               </>
             ) : (
               <>
+                {/* Sign In is hidden while the community is hidden */}
                 <Link
-                  href="/login"
-                  className="px-4 py-2 rounded-lg text-white font-medium hover:bg-white/20 transition min-w-25 text-center"
-                >
-                  {t('signIn')}
-                </Link>
-                <Link
-                  href="/login"
+                  href="/consultation"
                   className="px-4 py-2 rounded-lg bg-white text-teal-600 font-bold hover:bg-gray-100 transition shadow-lg min-w-30 text-center"
                 >
                   {t('getStarted')}
@@ -339,18 +323,6 @@ export default function Header() {
               </div>
 
               <Link
-                href="/community"
-                onClick={() => setMobileOpen(false)}
-                className={`flex items-center gap-2 px-4 py-3 rounded-lg transition font-medium ${pathname === "/community"
-                  ? "bg-white/20 text-white"
-                  : "text-white hover:bg-teal-600"
-                  }`}
-              >
-                {/* <Icons.Users /> */}
-                {t('community')}
-              </Link>
-
-              <Link
                 href="/consultation"
                 onClick={() => setMobileOpen(false)}
                 className={`px-4 py-3 rounded-lg transition font-medium ${pathname === "/consultation"
@@ -407,15 +379,9 @@ export default function Header() {
                   </>
                 ) : (
                   <>
+                    {/* Sign In is hidden while the community is hidden */}
                     <Link
-                      href="/login"
-                      onClick={() => setMobileOpen(false)}
-                      className="block px-4 py-3 rounded-lg text-white font-medium hover:bg-teal-600 transition text-center"
-                    >
-                      {t('signIn')}
-                    </Link>
-                    <Link
-                      href="/login"
+                      href="/consultation"
                       onClick={() => setMobileOpen(false)}
                       className="block px-4 py-3 rounded-lg bg-white text-teal-600 font-bold hover:bg-gray-100 transition text-center"
                     >
