@@ -73,7 +73,7 @@ export default async function AboutPage({ searchParams }: AboutPageProps) {
 
             <h3>Why I Created This Platform</h3>
             <p>
-              This website is my way of sharing guidance, practical tips, and creating a supportive space for nurses at every stage of their career. Whether you&apos;re a nursing student taking your first steps, a new graduate navigating your first role, or an experienced nurse looking for career advancement, this platform is designed for you.
+              This website is my way of sharing guidance and practical tips with Arab nurses who want to work in Ireland, step by step.
             </p>
 
             <h2>Our Mission</h2>
