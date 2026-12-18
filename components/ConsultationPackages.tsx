@@ -4,6 +4,8 @@ import { useTranslations } from "@/lib/translations";
 
 // Payment links for each package (Ziina).
 // Leave a link empty ("") and its button shows "Booking opens soon".
+const QUICK_CALL_LINK = "https://pay.ziina.com/arabnursementor/l1ephh7Bq";
+
 const PAYMENT_LINKS = {
   basic: "https://pay.ziina.com/arabnursementor/to33a43IG",
   standard: "https://pay.ziina.com/arabnursementor/mXhKKfTDJ",
@@ -49,6 +51,26 @@ export default function ConsultationPackages() {
 
       {/* Packages */}
       <section className="max-w-6xl mx-auto px-6 py-16">
+        <div className="mb-10 flex flex-col md:flex-row md:items-center gap-4 justify-between rounded-xl border border-teal-200 bg-teal-50 p-6">
+          <div>
+            <h2 className="text-xl font-semibold text-teal-900">{t("quickCallTitle")}</h2>
+            <p className="mt-1 text-slate-700">{t("quickCallDesc")}</p>
+          </div>
+          <div className="flex items-center gap-4 shrink-0">
+            <p className="flex items-baseline gap-2">
+              <span className="text-2xl font-bold text-teal-700" dir="ltr">{t("quickCallPrice")}</span>
+              <span className="text-sm text-slate-500">{t("quickCallPriceAed")}</span>
+            </p>
+            <a
+              href={QUICK_CALL_LINK}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block border border-teal-600 text-teal-700 px-5 py-2.5 rounded-lg font-medium hover:bg-teal-600 hover:text-white transition"
+            >
+              {t("quickCallBtn")}
+            </a>
+          </div>
+        </div>
         <div className="grid md:grid-cols-3 gap-6 items-stretch">
           {packages.map((pkg) => (
             <div
@@ -105,7 +127,18 @@ export default function ConsultationPackages() {
 
       {/* How it works + Good to know */}
       <section className="bg-slate-50 py-16">
-        <div className="max-w-5xl mx-auto px-6 grid md:grid-cols-2 gap-10">
+        <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-10">
+          <div>
+            <h2 className="text-2xl font-semibold text-teal-900">{t("consultWhoTitle")}</h2>
+            <ul className="mt-6 space-y-3 text-slate-700">
+              {splitItems(t("consultWhoItems")).map((item) => (
+                <li key={item} className="flex gap-2">
+                  <span className="text-teal-600">✓</span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
           <div>
             <h2 className="text-2xl font-semibold text-teal-900">{t("consultHowTitle")}</h2>
             <ol className="mt-6 space-y-4">
