@@ -45,8 +45,8 @@ export default function AboutContent() {
     { icon: icons.globe, label: t("aboutIntlLabel"), value: t("aboutIntl") },
     { icon: icons.users, label: t("aboutLeadershipLabel"), value: t("aboutLeadership") },
   ];
-  const btnPrimary = "inline-flex items-center justify-center rounded-lg bg-teal-700 px-6 py-3 font-semibold text-white shadow-sm transition hover:bg-teal-800";
-  const btnOutline = "inline-flex items-center justify-center rounded-lg border-2 border-teal-700 px-6 py-3 font-semibold text-teal-800 transition hover:bg-teal-50";
+  const btnPrimary = "inline-flex items-center justify-center rounded-lg bg-teal-600 px-6 py-3 font-medium text-white transition hover:bg-teal-700";
+  const btnOutline = "inline-flex items-center justify-center rounded-lg border border-teal-600 px-6 py-3 font-medium text-teal-600 transition hover:bg-teal-50";
 
   return (
     <main dir={lang === "ar" ? "rtl" : "ltr"} className="bg-linear-to-b from-teal-50/70 via-white to-teal-50/50">
@@ -58,7 +58,7 @@ export default function AboutContent() {
             <div className="mx-auto w-fit rounded-full bg-white p-2 shadow-md ring-4 ring-teal-200 lg:mx-0">
               <Image src="/asha-regal.jpg" alt={t("aboutName")} width={200} height={200} priority className="h-44 w-44 rounded-full object-cover object-top" />
             </div>
-            <h1 className="mt-5 text-3xl font-bold text-slate-900">{t("aboutName")}</h1>
+            <h1 className="mt-5 text-3xl font-semibold text-teal-900">{t("aboutName")}</h1>
             <p className="mt-1 text-slate-600">{t("aboutRole")}</p>
             <p className="mt-4 inline-block rounded-full bg-teal-100 px-4 py-2 font-semibold text-teal-800">{t("aboutYearsBadge")}</p>
             <ul className="mt-6 divide-y divide-teal-100 text-start">
@@ -66,8 +66,8 @@ export default function AboutContent() {
                 <li key={f.label} className="flex items-start gap-4 py-4">
                   <span className="mt-0.5 shrink-0 text-teal-700"><Icon className="h-8 w-8">{f.icon}</Icon></span>
                   <span>
-                    <span className="block font-semibold text-slate-900">{f.label}</span>
-                    <span className="block text-sm text-slate-600">{f.value}</span>
+                    <span className="block font-semibold text-teal-900">{f.label}</span>
+                    <span className="block text-slate-600">{f.value}</span>
                   </span>
                 </li>
               ))}
@@ -77,30 +77,30 @@ export default function AboutContent() {
           {/* Intro card */}
           <div className="rounded-2xl border border-teal-100 bg-white p-6 shadow-sm sm:p-8">
             <Pill>{t("aboutPillMe")}</Pill>
-            <h2 className="mt-4 text-2xl font-bold leading-tight text-slate-900 sm:text-3xl">{t("aboutHeading")}</h2>
-            <p className="mt-4 text-lg leading-relaxed text-slate-700">{t("aboutIntro")}</p>
+            <h2 className="mt-4 text-2xl font-semibold leading-tight text-teal-900 sm:text-3xl">{t("aboutHeading")}</h2>
+            <p className="mt-4 text-lg leading-relaxed text-slate-600">{t("aboutIntro")}</p>
 
             <div className="mt-8 grid grid-cols-2 gap-px overflow-hidden rounded-xl bg-teal-100 sm:grid-cols-4">
               {highlights.map((h, i) => (
                 <div key={h} className="flex flex-col items-center gap-2 bg-teal-50 px-3 py-5 text-center">
                   <span className="text-teal-700"><Icon className="h-9 w-9">{highlightIcons[i]}</Icon></span>
-                  <span className="text-sm font-semibold text-slate-800">{h}</span>
+                  <span className="font-medium text-slate-800">{h}</span>
                 </div>
               ))}
             </div>
 
             <div className="mt-8 grid gap-8 md:grid-cols-2 md:gap-0 md:divide-x md:divide-teal-100 rtl:md:divide-x-reverse">
               <div className="md:pe-8">
-                <h3 className="flex items-center gap-3 text-xl font-bold text-slate-900">
+                <h3 className="flex items-center gap-3 text-xl font-semibold text-teal-900">
                   <span className="text-teal-700"><Icon className="h-8 w-8">{icons.target}</Icon></span>{t("aboutPassionTitle")}
                 </h3>
-                <p className="mt-3 leading-relaxed text-slate-700">{t("aboutPassion")}</p>
+                <p className="mt-3 leading-relaxed text-slate-600">{t("aboutPassion")}</p>
               </div>
               <div className="md:ps-8">
-                <h3 className="flex items-center gap-3 text-xl font-bold text-slate-900">
+                <h3 className="flex items-center gap-3 text-xl font-semibold text-teal-900">
                   <span className="text-teal-700"><Icon className="h-8 w-8">{icons.flag}</Icon></span>{t("aboutMissionTitle")}
                 </h3>
-                <p className="mt-3 leading-relaxed text-slate-700">{t("aboutMission")}</p>
+                <p className="mt-3 leading-relaxed text-slate-600">{t("aboutMission")}</p>
               </div>
             </div>
 
@@ -115,20 +115,20 @@ export default function AboutContent() {
       <section className="mx-auto max-w-6xl px-4 pb-12 sm:px-6">
         <div className="rounded-2xl border border-teal-100 bg-white p-6 shadow-sm sm:p-10">
           <Pill>{t("aboutPillStory")}</Pill>
-          <h2 className="mt-4 text-2xl font-bold text-slate-900 sm:text-3xl">{t("aboutStoryTitle")}</h2>
+          <h2 className="mt-4 text-2xl font-semibold text-teal-900 sm:text-3xl">{t("aboutStoryTitle")}</h2>
           <div className="mt-8 grid items-start gap-8 lg:grid-cols-2 lg:gap-10">
-            <div className="space-y-4 border-s-4 border-teal-600 ps-5 text-lg leading-relaxed text-slate-700">
+            <div className="space-y-4 border-s-4 border-teal-600 ps-5 text-lg leading-relaxed text-slate-600">
               {split(t("aboutStoryText")).map((p) => <p key={p}>{p}</p>)}
             </div>
             <div className="rounded-xl bg-teal-50 p-6">
-              <h3 className="text-xl font-bold text-teal-900">{t("aboutOfferTitle")}</h3>
+              <h3 className="text-xl font-semibold text-teal-900">{t("aboutOfferTitle")}</h3>
               <ul className="mt-4 divide-y divide-teal-100">
                 {offerTitles.map((title, i) => (
                   <li key={title} className="flex items-start gap-4 py-4">
                     <span className="mt-0.5 shrink-0 text-teal-700"><Icon>{offerIcons[i]}</Icon></span>
                     <span>
-                      <span className="block font-semibold text-slate-900">{title}</span>
-                      <span className="block text-sm leading-relaxed text-slate-600">{offerDescs[i]}</span>
+                      <span className="block font-semibold text-teal-900">{title}</span>
+                      <span className="block leading-relaxed text-slate-600">{offerDescs[i]}</span>
                     </span>
                   </li>
                 ))}
@@ -145,7 +145,7 @@ export default function AboutContent() {
             <Image src="/images/about/journy.png" alt="A road with the word START painted on it" fill loading="eager" className="object-cover" sizes="(max-width: 768px) 100vw, 50vw" />
           </div>
           <div className="text-center md:text-start">
-            <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">{t("aboutCtaTitle")}</h2>
+            <h2 className="text-2xl font-semibold text-teal-900 sm:text-3xl">{t("aboutCtaTitle")}</h2>
             <p className="mt-3 text-lg text-slate-600">{t("aboutCtaText")}</p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:justify-center md:justify-start">
               <Link href="/guidance" className={btnPrimary}>{t("aboutCtaGuidance")}</Link>
