@@ -1,4 +1,5 @@
 import { sanityClient } from "@/lib/sanity.client";
+import { NOT_HIDDEN } from "@/lib/hiddenArticles";
 import { groq } from "next-sanity";
 
 const SITE_URL = "http://localhost:3000";
@@ -12,7 +13,7 @@ interface Article {
 export default async function sitemap() {
   // Hämta alla publicerade artiklar
   const articles = await sanityClient.fetch(groq`
-    *[_type == "article"]{
+    *[_type == "article" && ${NOT_HIDDEN}]{
       "slug": slug.current,
       _updatedAt
     }

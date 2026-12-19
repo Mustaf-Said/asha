@@ -7,8 +7,6 @@ import { useTranslations } from "@/lib/translations";
 const categories = [
   { titleKey: "topicPath" as const, descKey: "topicPathDesc" as const, slug: "path-to-ireland", image: "/images/categories/international.png" },
   { titleKey: "topicEnglish" as const, descKey: "topicEnglishDesc" as const, slug: "english-tests", image: "/images/categories/career.png" },
-  { titleKey: "topicJobs" as const, descKey: "topicJobsDesc" as const, slug: "jobs-and-interviews", image: "/images/categories/leadership.png" },
-  { titleKey: "topicLife" as const, descKey: "topicLifeDesc" as const, slug: "life-in-ireland", image: "/images/categories/wellbeing.png" },
   { titleKey: "topicLeadership" as const, descKey: "topicLeadershipDesc" as const, slug: "leadership-wellbeing", image: "/images/categories/students.png" },
 ];
 

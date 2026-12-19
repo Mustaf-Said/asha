@@ -32,7 +32,7 @@ export const translations = {
     // Categories
     categoriesTitle: "Explore by Category",
     topicPath: "The Path to Ireland",
-    topicPathDesc: "Step by step: English test, NMBI, aptitude test, job and pay",
+    topicPathDesc: "Step by step: English test, adaptation or aptitude test, and pay",
     topicEnglish: "English Tests",
     topicEnglishDesc: "OET or IELTS: the scores you need and how to prepare",
     topicJobs: "Jobs & Interviews",
@@ -54,12 +54,12 @@ export const translations = {
 
     // Featured Guidance
     featuredGuidanceTitle: "Featured Guidance",
-    careerPathsTitle: "NMBI Registration and Your Decision Letter",
-    careerPathsDesc: "How registration with NMBI works, what the Decision Letter means, and what comes next.",
-    internationalArticleTitle: "After 21 Months: Stamp 4 and Part-Time Work",
-    internationalArticleDesc: "What Stamp 4 gives you, when you can apply, and how part-time hours work.",
-    wellbeingArticleTitle: "Your First Month in Ireland",
-    wellbeingArticleDesc: "Housing, your immigration card, PPS number, bank account and transport.",
+    careerPathsTitle: "The English Test: OET or IELTS",
+    careerPathsDesc: "The scores NMBI asks for, how long results last, and which test types are not accepted.",
+    internationalArticleTitle: "Adaptation or Aptitude Test",
+    internationalArticleDesc: "The two compensation measure options, and who can choose between them.",
+    wellbeingArticleTitle: "Understanding HSE Nursing Pay Scales",
+    wellbeingArticleDesc: "The official Enhanced Nurse pay scale from 1 June 2026, before tax.",
 
     // Community Preview
     communityPreviewTitle: "Join the Conversation",
@@ -120,7 +120,7 @@ export const translations = {
     aboutStoryText: "I created Arab Nurse Mentor after my own move from the Gulf to Ireland.|I know how confusing registration and a new health system can feel, so I share clear, honest guidance to help you move forward, step by step.",
     aboutOfferTitle: "What I offer",
     aboutOfferTitles: "Guidance articles|Personal consultations|CV and interview preparation|Safe, honest advice",
-    aboutOfferDescs: "Free articles on NMBI, English tests, permits and pay.|One-to-one online sessions to plan your next steps.|CV editing and a mock interview (Premium package).|Trusted agencies paid by the employer, so you avoid scams.",
+    aboutOfferDescs: "Free articles on English tests, the adaptation or aptitude test, and nurse pay.|One-to-one online sessions to plan your next steps.|CV editing and a mock interview (Premium package).|Trusted agencies paid by the employer, so you avoid scams.",
     aboutCtaTitle: "Ready to Start Your Journey?",
     aboutCtaText: "Read the guidance or book a consultation to take your next step.",
     aboutCtaGuidance: "Explore Guidance",
@@ -272,7 +272,7 @@ export const translations = {
     // Categories
     categoriesTitle: "Baadh Qaybaha",
     topicPath: "Jidka Ireland",
-    topicPathDesc: "Tallaabo tallaabo: imtixaanka Ingiriisiga, NMBI, imtixaanka aptitude, shaqo iyo mushahar",
+    topicPathDesc: "Tallaabo tallaabo: imtixaanka Ingiriisiga, la-qabsiga ama imtixaanka aptitude, iyo mushaharka",
     topicEnglish: "Imtixaannada Ingiriisiga",
     topicEnglishDesc: "OET ama IELTS: dhibcaha loo baahan yahay iyo sida loo diyaargaroobo",
     topicJobs: "Shaqo iyo Wareysiyo",
@@ -294,12 +294,12 @@ export const translations = {
 
     // Featured Guidance
     featuredGuidanceTitle: "Hagaha Muhiimka ah",
-    careerPathsTitle: "Diiwaangelinta NMBI iyo Warqadda Go'aanka",
-    careerPathsDesc: "Sida diiwaangelinta NMBI u shaqeyso, waxa Warqadda Go'aanku ka dhigan tahay, iyo waxa xiga.",
-    internationalArticleTitle: "Kadib 21 Bilood: Stamp 4 iyo Shaqo Waqti-dhiman",
-    internationalArticleDesc: "Waxa Stamp 4 ku siiso, goorta aad codsan karto, iyo sida saacadaha waqti-dhimanka u shaqeeyaan.",
-    wellbeingArticleTitle: "Bishaada Ugu Horreysa ee Ireland",
-    wellbeingArticleDesc: "Guri, kaarka socdaalka, lambarka PPS, akoon bangi iyo gaadiid.",
+    careerPathsTitle: "Imtixaanka Ingiriisiga: OET ama IELTS",
+    careerPathsDesc: "Dhibcaha NMBI ay weydiiso, muddada natiijadu shaqeyso, iyo noocyada imtixaanka aan la aqbalin.",
+    internationalArticleTitle: "La-qabsiga ama Imtixaanka Aptitude",
+    internationalArticleDesc: "Labada doorasho ee tallaabada magdhowga, iyo cidda kala dooran karta.",
+    wellbeingArticleTitle: "Fahamka Mushaharka Kalkaaliyayaasha HSE",
+    wellbeingArticleDesc: "Mushaharka rasmiga ah ee Enhanced Nurse laga bilaabo 1 June 2026, ka hor canshuurta.",
 
     // Community Preview
     communityPreviewTitle: "Ku biir Wadahadallada",
@@ -360,7 +360,7 @@ export const translations = {
     aboutStoryText: "Waxaan aasaasay Arab Nurse Mentor kadib markii aan aniga laftaydu ka soo guuray Khaliijka una guuray Ireland.|Waan ogahay sida ay u jahwareerin karaan diiwaangelinta iyo nidaam caafimaad oo cusub, sidaa darteed waxaan wadaagaa hagitaan cad oo daacad ah si aad hore ugu socoto, tallaabo tallaabo.",
     aboutOfferTitle: "Waxa aan bixiyo",
     aboutOfferTitles: "Maqaallo hagitaan|La-tashi shakhsi ah|Diyaarinta CV-ga iyo waraysiga|Talo daacad ah oo ammaan ah",
-    aboutOfferDescs: "Maqaallo bilaash ah oo ku saabsan NMBI, imtixaannada Ingiriisiga, ogolaanshaha iyo mushaharka.|Kulamo hal-ka-hal ah oo khadka ah si aan u qorsheyno tallaabooyinkaaga.|Hagaajinta CV-ga iyo waraysi tijaabo ah (xirmada Premium).|Shirkado la isku halleyn karo oo loo-shaqeeyuhu lacagta siiyo, si aad uga badbaaddo khiyaanada.",
+    aboutOfferDescs: "Maqaallo bilaash ah oo ku saabsan imtixaannada Ingiriisiga, la-qabsiga ama imtixaanka aptitude, iyo mushaharka.|Kulamo hal-ka-hal ah oo khadka ah si aan u qorsheyno tallaabooyinkaaga.|Hagaajinta CV-ga iyo waraysi tijaabo ah (xirmada Premium).|Shirkado la isku halleyn karo oo loo-shaqeeyuhu lacagta siiyo, si aad uga badbaaddo khiyaanada.",
     aboutCtaTitle: "Diyaar ma u tahay inaad bilowdo safarkaaga?",
     aboutCtaText: "Akhri maqaallada ama ballanso la-tashi si aad u qaaddo tallaabadaada xigta.",
     aboutCtaGuidance: "Eeg Maqaallada",
@@ -512,7 +512,7 @@ export const translations = {
     // Categories
     categoriesTitle: "استكشف حسب الفئة",
     topicPath: "الطريق إلى إيرلندا",
-    topicPathDesc: "خطوة بخطوة: امتحان الإنجليزي، NMBI، اختبار الكفاءة، الشغل والراتب",
+    topicPathDesc: "خطوة بخطوة: امتحان الإنجليزي، فترة التأقلم أو اختبار الكفاءة، والراتب",
     topicEnglish: "امتحانات الإنجليزي",
     topicEnglishDesc: "OET أو IELTS: الدرجات المطلوبة وطريقة التحضير",
     topicJobs: "الشغل والمقابلات",
@@ -534,12 +534,12 @@ export const translations = {
 
     // Featured Guidance
     featuredGuidanceTitle: "إرشادات مميزة",
-    careerPathsTitle: "التسجيل في NMBI ورسالة القرار",
-    careerPathsDesc: "كيف يتم التسجيل في NMBI، وماذا تعني رسالة القرار، وما الخطوة التالية.",
-    internationalArticleTitle: "بعد ٢١ شهر: ستامب ٤ والدوام الجزئي",
-    internationalArticleDesc: "ماذا يعطيك ستامب ٤، ومتى تقدرين تقدمين عليه، وكيف يكون الدوام الجزئي.",
-    wellbeingArticleTitle: "أول شهر لك في إيرلندا",
-    wellbeingArticleDesc: "السكن، بطاقة الإقامة، رقم PPS، الحساب البنكي والمواصلات.",
+    careerPathsTitle: "امتحان اللغة الإنجليزية: OET أو IELTS",
+    careerPathsDesc: "الدرجات اللي تطلبها NMBI، ومدة صلاحية النتيجة، وأنواع الامتحان غير المقبولة.",
+    internationalArticleTitle: "فترة التأقلم أو امتحان الكفاءة",
+    internationalArticleDesc: "خيارا الإجراء التعويضي، ومين تقدر تختار بينهم.",
+    wellbeingArticleTitle: "فهم سلّم رواتب التمريض في HSE",
+    wellbeingArticleDesc: "سلّم رواتب Enhanced Nurse الرسمي من ١ يونيو ٢٠٢٦، قبل الضريبة.",
 
     // Community Preview
     communityPreviewTitle: "انضم إلى المحادثة",
@@ -600,7 +600,7 @@ export const translations = {
     aboutStoryText: "أنشأت «مرشدة الممرضين العرب» بعد تجربتي في الانتقال من الخليج إلى إيرلندا.|أعرف كم يكون التسجيل والتأقلم مع نظام صحي جديد محيّراً، لذلك أشارك إرشاداً واضحاً وصادقاً يساعدك تتقدمين خطوة بخطوة.",
     aboutOfferTitle: "ماذا أقدم",
     aboutOfferTitles: "مقالات إرشادية|استشارات شخصية|تجهيز السيرة الذاتية والمقابلة|نصيحة صادقة وآمنة",
-    aboutOfferDescs: "مقالات مجانية عن NMBI وامتحانات الإنجليزي والتصاريح والرواتب.|جلسات فردية أونلاين لنخطط خطواتك القادمة.|تعديل السيرة الذاتية ومقابلة تجريبية (الباقة المميزة Premium).|وكالات موثوقة يدفع لها صاحب العمل، حتى تتجنبي النصب.",
+    aboutOfferDescs: "مقالات مجانية عن امتحانات الإنجليزي، وفترة التأقلم أو امتحان الكفاءة، ورواتب الممرضات.|جلسات فردية أونلاين لنخطط خطواتك القادمة.|تعديل السيرة الذاتية ومقابلة تجريبية (الباقة المميزة Premium).|وكالات موثوقة يدفع لها صاحب العمل، حتى تتجنبي النصب.",
     aboutCtaTitle: "جاهزة تبدئين رحلتك؟",
     aboutCtaText: "اقرئي المقالات أو احجزي استشارة، وخذي خطوتك القادمة.",
     aboutCtaGuidance: "تصفحي المقالات",

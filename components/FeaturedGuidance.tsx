@@ -7,20 +7,20 @@ const featuredGuidance = [
   {
     titleKey: "careerPathsTitle" as const,
     descKey: "careerPathsDesc" as const,
-    href: "/guidance/nmbi-registration-decision-letter",
-    image: "/images/articles/step2.jpg",
+    href: "/guidance/english-test-oet-ielts",
+    image: "/images/articles/step1.jpg",
   },
   {
     titleKey: "internationalArticleTitle" as const,
     descKey: "internationalArticleDesc" as const,
-    href: "/guidance/stamp-4-and-part-time-work",
-    image: "/images/articles/jobs.jpg",
+    href: "/guidance/adaptation-or-aptitude-test",
+    image: "/images/articles/step3.jpg",
   },
   {
     titleKey: "wellbeingArticleTitle" as const,
     descKey: "wellbeingArticleDesc" as const,
-    href: "/guidance/first-month-in-ireland-checklist",
-    image: "/images/articles/life.jpg",
+    href: "/guidance/nurse-pay-ireland-hse",
+    image: "/images/articles/step5.jpg",
   },
 ];
 

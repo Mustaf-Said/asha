@@ -28,8 +28,6 @@ export default function Footer() {
           <ul className="space-y-2 text-sm">
             <li><Link href="/guidance?category=path-to-ireland" className="hover:text-white">{t('topicPath')}</Link></li>
             <li><Link href="/guidance?category=english-tests" className="hover:text-white">{t('topicEnglish')}</Link></li>
-            <li><Link href="/guidance?category=jobs-and-interviews" className="hover:text-white">{t('topicJobs')}</Link></li>
-            <li><Link href="/guidance?category=life-in-ireland" className="hover:text-white">{t('topicLife')}</Link></li>
             <li><Link href="/guidance?category=leadership-wellbeing" className="hover:text-white">{t('topicLeadership')}</Link></li>
           </ul>
         </div>

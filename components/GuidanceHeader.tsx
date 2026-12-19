@@ -7,8 +7,6 @@ import { useTranslations } from "@/lib/translations";
 const guidanceItems = [
   { titleKey: "topicPath", descKey: "topicPathDesc" },
   { titleKey: "topicEnglish", descKey: "topicEnglishDesc" },
-  { titleKey: "topicJobs", descKey: "topicJobsDesc" },
-  { titleKey: "topicLife", descKey: "topicLifeDesc" },
   { titleKey: "topicLeadership", descKey: "topicLeadershipDesc" },
 ] as const;
 
