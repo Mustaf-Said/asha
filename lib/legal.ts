@@ -165,6 +165,7 @@ export const legalContent: Record<LegalPageKey, Record<Lang, LegalDoc>> = {
           heading: "Cookies and storage",
           paragraphs: [
             "We do not use advertising or tracking cookies. Your browser saves the language you choose so the site remembers it next time.",
+            "We use Vercel Web Analytics to count visits to this site. It does not use cookies and does not identify you. We only see totals, such as the number of visits, the pages viewed and the country.",
           ],
         },
         {
@@ -216,6 +217,7 @@ export const legalContent: Record<LegalPageKey, Record<Lang, LegalDoc>> = {
           heading: "Cookies iyo kaydin",
           paragraphs: [
             "Ma isticmaalno cookies xayeysiis ama raadraac. Browser-kaagu wuxuu kaydiyaa luqadda aad doorato si website-ku u xasuusto marka xigta.",
+            "Waxaan isticmaalnaa Vercel Web Analytics si aan u tirino booqashooyinka website-kan. Ma isticmaasho cookies mana ku aqoonsato. Waxaan kaliya aragnaa tirooyin guud, sida tirada booqashooyinka, boggaga la eegay iyo dalka.",
           ],
         },
         {
@@ -267,6 +269,7 @@ export const legalContent: Record<LegalPageKey, Record<Lang, LegalDoc>> = {
           heading: "ملفات تعريف الارتباط والتخزين",
           paragraphs: [
             "لا نستخدم ملفات تعريف ارتباط للإعلانات أو التتبع. يحفظ متصفحك اللغة التي تختارها فقط، حتى يتذكرها الموقع في المرة القادمة.",
+            "نستخدم أداة Vercel Web Analytics لإحصاء زيارات الموقع، وهي لا تستخدم ملفات تعريف الارتباط ولا تتعرّف على هويتك، ولا نرى إلا أرقامًا إجمالية، مثل عدد الزيارات والصفحات التي فُتحت والدولة.",
           ],
         },
         {
