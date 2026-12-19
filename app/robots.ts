@@ -1,3 +1,5 @@
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.arabnursementor.com";
+
 export default function robots() {
   return {
     rules: [
@@ -7,7 +9,6 @@ export default function robots() {
         disallow: ["/api", "/_next"],
       },
     ],
-    sitemap: "http://localhost:3000/sitemap.xml",
-    // ⬆️ ändra till riktig domän sen
+    sitemap: `${SITE_URL}/sitemap.xml`,
   };
 }

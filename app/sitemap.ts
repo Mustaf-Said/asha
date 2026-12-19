@@ -2,7 +2,7 @@ import { sanityClient } from "@/lib/sanity.client";
 import { NOT_HIDDEN } from "@/lib/hiddenArticles";
 import { groq } from "next-sanity";
 
-const SITE_URL = "http://localhost:3000";
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://www.arabnursementor.com";
 // ⬆️ ändra till din riktiga domän senare
 
 interface Article {
