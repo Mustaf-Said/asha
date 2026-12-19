@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 533" role="img" aria-label="A road through green hills with the word START painted on it">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3f8fd6"/><stop offset="1" stop-color="#cfe7f7"/>
+    </linearGradient>
+    <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fae73"/><stop offset="1" stop-color="#5f9358"/>
+    </linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9cc26a"/><stop offset="1" stop-color="#6e9a3f"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6b7077"/><stop offset="1" stop-color="#3b3f44"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="533" fill="url(#sky)"/>
+  <g fill="#ffffff" opacity="0.9">
+    <ellipse cx="140" cy="70" rx="70" ry="18"/><ellipse cx="185" cy="60" rx="45" ry="20"/>
+    <ellipse cx="560" cy="95" rx="80" ry="16"/><ellipse cx="610" cy="84" rx="48" ry="18"/>
+    <ellipse cx="350" cy="40" rx="40" ry="10" opacity="0.7"/>
+  </g>
+  <path d="M0 205 Q 160 170 330 190 T 800 175 L 800 260 L 0 260 Z" fill="#8fa7b8" opacity="0.6"/>
+  <path d="M0 225 Q 200 190 420 215 T 800 205 L 800 290 L 0 290 Z" fill="url(#hillFar)"/>
+  <path d="M440 214 Q 600 190 800 200 L 800 238 Q 620 230 470 236 Z" fill="#2f5d34"/>
+  <path d="M0 245 Q 250 215 520 240 T 800 235 L 800 533 L 0 533 Z" fill="url(#field)"/>
+  <g stroke="#5b7f33" stroke-width="2" opacity="0.35">
+    <path d="M20 330 l6 -14 M60 360 l5 -12 M120 420 l7 -16 M700 340 l-6 -14 M740 400 l-6 -15 M660 450 l-7 -16 M90 480 l6 -15 M710 500 l-6 -14"/>
+  </g>
+  <path d="M398 232 C 380 250 370 262 392 278 C 420 298 330 330 260 400 L 120 533 L 690 533 L 520 400 C 470 350 430 310 450 285 C 470 262 420 250 404 232 Z" fill="url(#road)"/>
+  <path d="M397 236 C 382 252 376 262 394 278 C 418 300 335 332 268 400 L 132 533" fill="none" stroke="#f2f2f2" stroke-width="3" opacity="0.8"/>
+  <path d="M405 236 C 422 252 445 264 448 285 C 432 312 466 350 512 400 L 676 533" fill="none" stroke="#f2f2f2" stroke-width="3" opacity="0.8"/>
+  <g fill="#f5f5f5">
+    <rect x="413" y="300" width="4" height="12" transform="rotate(10 415 306)"/>
+    <rect x="408" y="325" width="5" height="16" transform="rotate(6 410 333)"/>
+    <rect x="404" y="355" width="6" height="22"/>
+    <path d="M407 372 L 385 395 L 397 395 L 397 418 L 417 418 L 417 395 L 429 395 Z"/>
+  </g>
+  <text x="405" y="500" text-anchor="middle" font-family="Roboto, Arial, Helvetica, sans-serif" font-weight="900" font-size="92" letter-spacing="10" fill="#f5f5f5" transform="matrix(1 0 0 0.62 0 190)">START</text>
+</svg>

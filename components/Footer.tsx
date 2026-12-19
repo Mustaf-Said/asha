@@ -52,9 +52,9 @@ export default function Footer() {
             {t('footerLegal')}
           </h4>
           <ul className="space-y-2 text-sm">
-            <li><a href="#" className="hover:text-white">{t('footerDisclaimer')}</a></li>
-            <li><a href="#" className="hover:text-white">{t('footerPrivacy')}</a></li>
-            <li><a href="#" className="hover:text-white">{t('footerTerms')}</a></li>
+            <li><a href="/disclaimer" className="hover:text-white">{t('footerDisclaimer')}</a></li>
+            <li><a href="/privacy" className="hover:text-white">{t('footerPrivacy')}</a></li>
+            <li><a href="/terms" className="hover:text-white">{t('footerTerms')}</a></li>
           </ul>
         </div>
       </div>

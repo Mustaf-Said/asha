@@ -112,9 +112,10 @@ export default async function AboutPage({ searchParams }: AboutPageProps) {
         <div className="mt-16 grid md:grid-cols-2 gap-8 items-center">
           <div className="relative h-80 rounded-xl overflow-hidden border border-slate-200 shadow-lg bg-linear-to-br from-teal-50 to-blue-50">
             <Image
-              src="/images/about/journy.png"
+              src="/images/about/road-start.svg"
               fill
-              alt="Nursing community"
+              unoptimized
+              alt="A road with the word START painted on it"
               className="object-cover"
               priority
               loading="eager"

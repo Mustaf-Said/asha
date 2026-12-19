@@ -36,6 +36,18 @@ export default async function sitemap() {
       url: `${SITE_URL}/about`,
       lastModified: new Date(),
     },
+    {
+      url: `${SITE_URL}/disclaimer`,
+      lastModified: new Date(),
+    },
+    {
+      url: `${SITE_URL}/privacy`,
+      lastModified: new Date(),
+    },
+    {
+      url: `${SITE_URL}/terms`,
+      lastModified: new Date(),
+    },
     ...articleUrls,
   ];
 }
