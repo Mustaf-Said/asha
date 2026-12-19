@@ -108,7 +108,7 @@ export default function Header() {
                 onClick={() =>
                   setDesktopGuidanceOpen((prev) => !prev)
                 }
-                className="flex items-center gap-2 px-3 py-2 rounded-lg text-white hover:bg-white/20 transition font-medium"
+                className="flex items-center gap-2 px-3 py-2 rounded-lg text-white hover:bg-white/20 transition text-lg font-semibold"
                 aria-expanded={desktopGuidanceOpen}
               >
                 {t('guidance')}
@@ -136,7 +136,7 @@ export default function Header() {
 
             <Link
               href="/consultation"
-              className={`px-3 py-2 rounded-lg transition font-medium ${pathname === "/consultation"
+              className={`px-3 py-2 rounded-lg transition text-lg font-semibold ${pathname === "/consultation"
                 ? "bg-white/20 text-white"
                 : "text-white hover:bg-white/10"
                 }`}
@@ -146,7 +146,7 @@ export default function Header() {
 
             <Link
               href="/about"
-              className={`px-3 py-2 rounded-lg transition font-medium ${pathname === "/about"
+              className={`px-3 py-2 rounded-lg transition text-lg font-semibold ${pathname === "/about"
                 ? "bg-white/20 text-white"
                 : "text-white hover:bg-white/10"
                 }`}
@@ -156,7 +156,7 @@ export default function Header() {
 
             <Link
               href="/contact"
-              className={`px-3 py-2 rounded-lg transition font-medium ${pathname === "/contact"
+              className={`px-3 py-2 rounded-lg transition text-lg font-semibold ${pathname === "/contact"
                 ? "bg-white/20 text-white"
                 : "text-white hover:bg-white/10"
                 }`}
@@ -166,7 +166,7 @@ export default function Header() {
 
             {/*  <Link
               href="/resources"
-              className={`px-3 py-2 rounded-lg transition font-medium ${pathname === "/resources"
+              className={`px-3 py-2 rounded-lg transition text-lg font-semibold ${pathname === "/resources"
                 ? "bg-white/20 text-white"
                 : "text-white hover:bg-white/10"
                 }`}
@@ -184,7 +184,7 @@ export default function Header() {
                 onClick={() =>
                   setLanguageDropdownOpen((prev) => !prev)
                 }
-                className="flex items-center gap-2 px-4 py-2 rounded-lg text-white hover:bg-white/20 transition font-medium text-sm"
+                className="flex items-center gap-2 px-4 py-2 rounded-lg text-white hover:bg-white/20 transition text-lg font-semibold"
                 aria-expanded={languageDropdownOpen}
               >
                 {/*    <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
@@ -238,7 +238,7 @@ export default function Header() {
                 {/* Sign In is hidden while the community is hidden */}
                 <Link
                   href="/consultation"
-                  className="px-4 py-2 rounded-lg bg-white text-teal-600 font-bold hover:bg-gray-100 transition shadow-lg min-w-30 text-center"
+                  className="px-4 py-2 rounded-lg bg-white text-teal-600 text-xl font-bold hover:bg-gray-100 transition shadow-lg min-w-30 text-center"
                 >
                   {t('getStarted')}
                 </Link>
@@ -291,7 +291,7 @@ export default function Header() {
                   onClick={() =>
                     setMobileGuidanceOpen((prev) => !prev)
                   }
-                  className="w-full flex justify-between items-center px-4 py-3 rounded-lg text-white font-medium hover:bg-teal-600 transition"
+                  className="w-full flex justify-between items-center px-4 py-3 rounded-lg text-white text-lg font-semibold hover:bg-teal-600 transition"
                   aria-expanded={mobileGuidanceOpen}
                 >
                   <span>{t('guidance')}</span>
@@ -323,7 +323,7 @@ export default function Header() {
               <Link
                 href="/consultation"
                 onClick={() => setMobileOpen(false)}
-                className={`px-4 py-3 rounded-lg transition font-medium ${pathname === "/consultation"
+                className={`px-4 py-3 rounded-lg transition text-lg font-semibold ${pathname === "/consultation"
                   ? "bg-white/20 text-white"
                   : "text-white hover:bg-teal-600"
                   }`}
@@ -334,7 +334,7 @@ export default function Header() {
               <Link
                 href="/about"
                 onClick={() => setMobileOpen(false)}
-                className={`px-4 py-3 rounded-lg transition font-medium ${pathname === "/about"
+                className={`px-4 py-3 rounded-lg transition text-lg font-semibold ${pathname === "/about"
                   ? "bg-white/20 text-white"
                   : "text-white hover:bg-teal-600"
                   }`}
@@ -345,7 +345,7 @@ export default function Header() {
               <Link
                 href="/contact"
                 onClick={() => setMobileOpen(false)}
-                className={`px-4 py-3 rounded-lg transition font-medium ${pathname === "/contact"
+                className={`px-4 py-3 rounded-lg transition text-lg font-semibold ${pathname === "/contact"
                   ? "bg-white/20 text-white"
                   : "text-white hover:bg-teal-600"
                   }`}
@@ -381,7 +381,7 @@ export default function Header() {
                     <Link
                       href="/consultation"
                       onClick={() => setMobileOpen(false)}
-                      className="block px-4 py-3 rounded-lg bg-white text-teal-600 font-bold hover:bg-gray-100 transition text-center"
+                      className="block px-4 py-3 rounded-lg bg-white text-teal-600 text-lg font-bold hover:bg-gray-100 transition text-center"
                     >
                       {t('getStarted')}
                     </Link>
