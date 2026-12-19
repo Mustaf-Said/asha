@@ -120,8 +120,40 @@ export default function ConsultationPackages() {
           ))}
         </div>
 
+        {/* Package comparison table */}
+        <div className="mt-16">
+          <h2 className="text-2xl md:text-3xl font-semibold text-teal-900 text-center">{t("compareTitle")}</h2>
+          <div className="mt-8 overflow-hidden rounded-xl border border-slate-200 bg-white">
+            <table className="w-full text-sm sm:text-base md:text-lg">
+              <thead>
+                <tr className="bg-teal-50 text-teal-900">
+                  <th className="px-3 py-3 sm:px-4 sm:py-4 text-start font-semibold">{t("compareService")}</th>
+                  <th className="px-1 py-3 sm:px-4 sm:py-4 text-center font-semibold">{t("pkgBasicName")}</th>
+                  <th className="px-1 py-3 sm:px-4 sm:py-4 text-center font-semibold">{t("pkgStandardName")}</th>
+                  <th className="px-1 py-3 sm:px-4 sm:py-4 text-center font-semibold bg-teal-100">{t("pkgPremiumName")}</th>
+                </tr>
+              </thead>
+              <tbody>
+                {splitItems(t("compareRows")).map((row) => {
+                  const [label, ...cells] = row.split(";").map((x) => x.trim());
+                  return (
+                    <tr key={label} className="border-t border-slate-200">
+                      <td className="px-3 py-3 sm:px-4 sm:py-4 text-slate-800">{label}</td>
+                      {cells.map((cell, i) => (
+                        <td key={i} className={`px-1 py-3 sm:px-4 sm:py-4 text-center ${cell === "✓" ? "text-teal-600 font-bold text-xl" : cell === "—" ? "text-slate-400" : "text-slate-800 font-medium"} ${i === 2 ? "bg-teal-50/60" : ""}`}>
+                          {cell}
+                        </td>
+                      ))}
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-4 text-center text-base text-slate-700">{t("consultWhatsAppNote")}</p>
+        </div>
+
         <p className="mt-8 text-center text-sm text-slate-600">{t("consultAedNote")}</p>
-        <p className="mt-2 text-center text-sm text-slate-600">{t("consultWhatsAppNote")}</p>
       </section>
 
       {/* How it works + Good to know */}
