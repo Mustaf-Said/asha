@@ -151,7 +151,7 @@ export const translations = {
     consultHowTitle: "How It Works",
     consultHowItems: "Choose your package and pay|Send me your payment confirmation|We book your 30-minute online session",
     consultRulesTitle: "Good to Know",
-    consultRulesItems: "No job guarantee – the hiring decision is the employer's|Guidance and education only – not medical or legal advice",
+    consultRulesItems: "Not an official body – I am not part of NMBI or the HSE, and the final registration decision is NMBI's|No job guarantee – the hiring decision is the employer's|I point you to trusted recruitment agencies that are paid by the employer, not by you, to help you avoid scams|Guidance and education only – not medical or legal advice",
 
     // Career Paths Page
     careerPathsPageTitle: "Nursing Career Paths",
@@ -357,7 +357,7 @@ export const translations = {
     consultHowTitle: "Sida Ay U Shaqeyso",
     consultHowItems: "Dooro xirmadaada oo bixi lacagta|Ii soo dir caddaynta lacag-bixinta|Waxaan qabaneynaa kulankaaga online ah ee 30 daqiiqo",
     consultRulesTitle: "Waa In Aad Ogaataa",
-    consultRulesItems: "Shaqo lama dammaanad qaado – go'aanka shaqaalaysiinta waa kan loo shaqeeyaha|Hago iyo waxbarasho oo kaliya – ma aha talo caafimaad ama sharci",
+    consultRulesItems: "Ma ihi hay'ad rasmi ah – ka mid ma ihi NMBI ama HSE, go'aanka ugu dambeeya ee diiwaangelinta waa kan NMBI|Shaqo lama dammaanad qaado – go'aanka shaqaalaysiinta waa kan loo shaqeeyaha|Waxaan kugu hagayaa wakaalado shaqaalaysiin oo la isku halleyn karo oo uu bixiyo loo shaqeeyaha, adiga ma aha, si aad uga badbaaddo khiyaanada|Hago iyo waxbarasho oo kaliya – ma aha talo caafimaad ama sharci",
 
     // Career Paths Page
     careerPathsPageTitle: "Waddooyinka Shaqada ee Kalkaalinta",
@@ -563,7 +563,7 @@ export const translations = {
     consultHowTitle: "كيف تحجز",
     consultHowItems: "اختر باقتك وادفع|أرسل لي إثبات الدفع|نحدد موعد جلستك الأونلاين ٣٠ دقيقة",
     consultRulesTitle: "مهم تعرفه",
-    consultRulesItems: "ما فيه ضمان وظيفة، قرار التوظيف عند جهة العمل|إرشاد وتعليم فقط، وليس نصيحة طبية أو قانونية",
+    consultRulesItems: "لسنا جهة رسمية، ولا نتبع NMBI أو HSE، والقرار النهائي للتسجيل عند NMBI|ما فيه ضمان وظيفة، قرار التوظيف عند جهة العمل|نرشدك لوكالات توظيف موثوقة يدفع لها المستشفى مو انتي، عشان تتجنبين النصب|إرشاد وتعليم فقط، وليس نصيحة طبية أو قانونية",
 
     // Career Paths Page
     careerPathsPageTitle: "مسارات الوظائف في التمريض",
