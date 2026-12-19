@@ -567,7 +567,7 @@ export const translations = {
     aboutIntlLabel: "الخبرة الدولية",
     aboutIntl: "الخليج وإيرلندا",
     aboutLeadershipLabel: "القيادة",
-    aboutLeadership: "أدوار قيادية، ومدرّبة سريرية معتمدة للممرضين الجدد",
+    aboutLeadership: "أدوار قيادية، وأدرّب الممرضين الجدد بعد إكمال دورة المدرّب السريري (Preceptor)",
     aboutHeading: "أنا آشا، ممرضة مسجّلة بدرجة متقدمة",
     aboutIntro: "أكثر من ١٦ سنة خبرة عملية في تمريض الأطفال والبالغين والأورام، بين الخليج وإيرلندا.",
     aboutPassionTitle: "شغفي",
