@@ -5,36 +5,9 @@ import Image from "next/image";
 import { useTranslations } from "@/lib/translations";
 
 const categories = [
-  {
-    titleKey: "nursingStudents" as const,
-    descKey: "nursingStudentsDesc" as const,
-    slug: "nursing-students",
-    image: "/images/categories/students.png",
-  },
-  {
-    titleKey: "careerDevelopment" as const,
-    descKey: "careerDevelopmentDesc" as const,
-    slug: "career-development",
-    image: "/images/categories/career.png",
-  },
-  {
-    titleKey: "leadership" as const,
-    descKey: "leadershipDesc" as const,
-    slug: "leadership",
-    image: "/images/categories/leadership.png",
-  },
-  {
-    titleKey: "wellbeing" as const,
-    descKey: "wellbeingDesc" as const,
-    slug: "wellbeing",
-    image: "/images/categories/wellbeing.png",
-  },
-  {
-    titleKey: "internationalNursing" as const,
-    descKey: "internationalNursingDesc" as const,
-    slug: "international-nursing",
-    image: "/images/categories/international.png",
-  },
+  { titleKey: "topicPath" as const, descKey: "topicPathDesc" as const, slug: "path-to-ireland", image: "/images/categories/international.png" },
+  { titleKey: "topicEnglish" as const, descKey: "topicEnglishDesc" as const, slug: "english-tests", image: "/images/categories/career.png" },
+  { titleKey: "topicLeadership" as const, descKey: "topicLeadershipDesc" as const, slug: "leadership-wellbeing", image: "/images/categories/students.png" },
 ];
 
 export default function CategoryGrid() {

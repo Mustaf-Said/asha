@@ -8,11 +8,9 @@ import { useTranslations } from "@/lib/translations";
 import { useLanguage, LangCode } from "@/contexts/LanguageContext";
 
 const guidanceCategories = [
-  { title: "Nursing Students", slug: "nursing-students", icon: "👨‍🎓" },
-  { title: "Career Development", slug: "career", icon: "💼" },
-  { title: "Leadership", slug: "leadership", icon: "👥" },
-  { title: "Wellbeing", slug: "wellbeing", icon: "🧘" },
-  { title: "International Nursing", slug: "international-nursing", icon: "🌍" },
+  { titleKey: "topicPath" as const, slug: "path-to-ireland", icon: "🇮🇪" },
+  { titleKey: "topicEnglish" as const, slug: "english-tests", icon: "📝" },
+  { titleKey: "topicLeadership" as const, slug: "leadership-wellbeing", icon: "🌱" },
 ];
 
 // Icon components
@@ -86,7 +84,6 @@ export default function Header() {
 
   const languages = [
     { code: "en" as LangCode, label: "English" },
-    { code: "so" as LangCode, label: "Somali" },
     { code: "ar" as LangCode, label: "Arabic" },
   ];
 
@@ -97,10 +94,10 @@ export default function Header() {
           {/* Logo */}
           <Link
             href="/"
-            className="flex items-center gap-2 text-white font-bold text-xl hover:opacity-90 transition"
+            className="flex items-center gap-2 text-white font-bold text-base sm:text-lg md:text-xl whitespace-nowrap hover:opacity-90 transition"
           >
             <Icons.Globe />
-            <span>GlobalNurse</span>
+            <span>{t('brandName')}</span>
           </Link>
 
           {/* Desktop Nav */}
@@ -111,7 +108,7 @@ export default function Header() {
                 onClick={() =>
                   setDesktopGuidanceOpen((prev) => !prev)
                 }
-                className="flex items-center gap-2 px-3 py-2 rounded-lg text-white hover:bg-white/20 transition font-medium"
+                className="flex items-center gap-2 px-3 py-2 rounded-lg text-white hover:bg-white/20 transition text-lg font-semibold"
                 aria-expanded={desktopGuidanceOpen}
               >
                 {t('guidance')}
@@ -119,7 +116,7 @@ export default function Header() {
               </button>
 
               {desktopGuidanceOpen && (
-                <div className="absolute text-[13px] left-0 top-full mt-1 w-30 bg-white border border-slate-200 rounded-xl shadow-xl p-2 z-50">
+                <div className="absolute text-[13px] left-0 top-full mt-1 w-60 bg-white border border-slate-200 rounded-xl shadow-xl p-2 z-50">
                   {guidanceCategories.map((cat) => (
                     <Link
                       key={cat.slug}
@@ -130,7 +127,7 @@ export default function Header() {
                       className="flex items-center gap-2 px-4 py-3 rounded-lg transition text-slate-700 hover:bg-slate-100"
                     >
                       {/* <span>{cat.icon}</span> */}
-                      {cat.title}
+                      {t(cat.titleKey)}
                     </Link>
                   ))}
                 </div>
@@ -138,29 +135,18 @@ export default function Header() {
             </div>
 
             <Link
-              href="/community"
-              className={`flex items-center gap-2 px-3 py-2 rounded-lg transition font-medium ${pathname === "/community"
+              href="/consultation"
+              className={`px-3 py-2 rounded-lg transition text-lg font-semibold ${pathname === "/consultation"
                 ? "bg-white/20 text-white"
                 : "text-white hover:bg-white/10"
                 }`}
             >
-              {/* <Icons.Users /> */}
-              {t('community')}
-            </Link>
-
-            <Link
-              href="/shop"
-              className={`px-3 py-2 rounded-lg transition font-medium ${pathname === "/shop"
-                ? "bg-white/20 text-white"
-                : "text-white hover:bg-white/10"
-                }`}
-            >
-              {t('shop')}
+              {t('consultation')}
             </Link>
 
             <Link
               href="/about"
-              className={`px-3 py-2 rounded-lg transition font-medium ${pathname === "/about"
+              className={`px-3 py-2 rounded-lg transition text-lg font-semibold ${pathname === "/about"
                 ? "bg-white/20 text-white"
                 : "text-white hover:bg-white/10"
                 }`}
@@ -168,9 +154,19 @@ export default function Header() {
               {t('about')}
             </Link>
 
+            <Link
+              href="/contact"
+              className={`px-3 py-2 rounded-lg transition text-lg font-semibold ${pathname === "/contact"
+                ? "bg-white/20 text-white"
+                : "text-white hover:bg-white/10"
+                }`}
+            >
+              {t('contactNav')}
+            </Link>
+
             {/*  <Link
               href="/resources"
-              className={`px-3 py-2 rounded-lg transition font-medium ${pathname === "/resources"
+              className={`px-3 py-2 rounded-lg transition text-lg font-semibold ${pathname === "/resources"
                 ? "bg-white/20 text-white"
                 : "text-white hover:bg-white/10"
                 }`}
@@ -188,7 +184,7 @@ export default function Header() {
                 onClick={() =>
                   setLanguageDropdownOpen((prev) => !prev)
                 }
-                className="flex items-center gap-2 px-4 py-2 rounded-lg text-white hover:bg-white/20 transition font-medium text-sm"
+                className="flex items-center gap-2 px-4 py-2 rounded-lg text-white hover:bg-white/20 transition text-lg font-semibold"
                 aria-expanded={languageDropdownOpen}
               >
                 {/*    <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
@@ -239,15 +235,10 @@ export default function Header() {
               </>
             ) : (
               <>
+                {/* Sign In is hidden while the community is hidden */}
                 <Link
-                  href="/login"
-                  className="px-4 py-2 rounded-lg text-white font-medium hover:bg-white/20 transition min-w-25 text-center"
-                >
-                  {t('signIn')}
-                </Link>
-                <Link
-                  href="/login"
-                  className="px-4 py-2 rounded-lg bg-white text-teal-600 font-bold hover:bg-gray-100 transition shadow-lg min-w-30 text-center"
+                  href="/consultation"
+                  className="px-4 py-2 rounded-lg bg-white text-teal-600 text-xl font-bold hover:bg-gray-100 transition shadow-lg min-w-30 text-center"
                 >
                   {t('getStarted')}
                 </Link>
@@ -300,7 +291,7 @@ export default function Header() {
                   onClick={() =>
                     setMobileGuidanceOpen((prev) => !prev)
                   }
-                  className="w-full flex justify-between items-center px-4 py-3 rounded-lg text-white font-medium hover:bg-teal-600 transition"
+                  className="w-full flex justify-between items-center px-4 py-3 rounded-lg text-white text-lg font-semibold hover:bg-teal-600 transition"
                   aria-expanded={mobileGuidanceOpen}
                 >
                   <span>{t('guidance')}</span>
@@ -322,7 +313,7 @@ export default function Header() {
                         className="flex items-center gap-2 px-3 py-2 rounded-lg transition text-white hover:bg-teal-500"
                       >
                         <span>{cat.icon}</span>
-                        {cat.title}
+                        {t(cat.titleKey)}
                       </Link>
                     ))}
                   </div>
@@ -330,37 +321,36 @@ export default function Header() {
               </div>
 
               <Link
-                href="/community"
+                href="/consultation"
                 onClick={() => setMobileOpen(false)}
-                className={`flex items-center gap-2 px-4 py-3 rounded-lg transition font-medium ${pathname === "/community"
+                className={`px-4 py-3 rounded-lg transition text-lg font-semibold ${pathname === "/consultation"
                   ? "bg-white/20 text-white"
                   : "text-white hover:bg-teal-600"
                   }`}
               >
-                {/* <Icons.Users /> */}
-                {t('community')}
-              </Link>
-
-              <Link
-                href="/shop"
-                onClick={() => setMobileOpen(false)}
-                className={`px-4 py-3 rounded-lg transition font-medium ${pathname === "/shop"
-                  ? "bg-white/20 text-white"
-                  : "text-white hover:bg-teal-600"
-                  }`}
-              >
-                {t('shop')}
+                {t('consultation')}
               </Link>
 
               <Link
                 href="/about"
                 onClick={() => setMobileOpen(false)}
-                className={`px-4 py-3 rounded-lg transition font-medium ${pathname === "/about"
+                className={`px-4 py-3 rounded-lg transition text-lg font-semibold ${pathname === "/about"
                   ? "bg-white/20 text-white"
                   : "text-white hover:bg-teal-600"
                   }`}
               >
                 {t('about')}
+              </Link>
+
+              <Link
+                href="/contact"
+                onClick={() => setMobileOpen(false)}
+                className={`px-4 py-3 rounded-lg transition text-lg font-semibold ${pathname === "/contact"
+                  ? "bg-white/20 text-white"
+                  : "text-white hover:bg-teal-600"
+                  }`}
+              >
+                {t('contactNav')}
               </Link>
 
               <div className="mt-4 pt-4 border-t border-teal-600 space-y-2">
@@ -387,17 +377,11 @@ export default function Header() {
                   </>
                 ) : (
                   <>
+                    {/* Sign In is hidden while the community is hidden */}
                     <Link
-                      href="/login"
+                      href="/consultation"
                       onClick={() => setMobileOpen(false)}
-                      className="block px-4 py-3 rounded-lg text-white font-medium hover:bg-teal-600 transition text-center"
-                    >
-                      {t('signIn')}
-                    </Link>
-                    <Link
-                      href="/login"
-                      onClick={() => setMobileOpen(false)}
-                      className="block px-4 py-3 rounded-lg bg-white text-teal-600 font-bold hover:bg-gray-100 transition text-center"
+                      className="block px-4 py-3 rounded-lg bg-white text-teal-600 text-lg font-bold hover:bg-gray-100 transition text-center"
                     >
                       {t('getStarted')}
                     </Link>

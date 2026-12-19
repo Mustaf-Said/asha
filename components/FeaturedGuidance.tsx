@@ -7,20 +7,20 @@ const featuredGuidance = [
   {
     titleKey: "careerPathsTitle" as const,
     descKey: "careerPathsDesc" as const,
-    href: "/guidance/career-paths",
-    image: "/images/featuredGuinense/guidance-career.png",
+    href: "/guidance/english-test-oet-ielts",
+    image: "/images/articles/step1.jpg",
   },
   {
     titleKey: "internationalArticleTitle" as const,
     descKey: "internationalArticleDesc" as const,
-    href: "/guidance/international-nursing",
-    image: "/images/featuredGuinense/International-Nursing.png",
+    href: "/guidance/adaptation-or-aptitude-test",
+    image: "/images/articles/step3.jpg",
   },
   {
     titleKey: "wellbeingArticleTitle" as const,
     descKey: "wellbeingArticleDesc" as const,
-    href: "/guidance/wellbeing",
-    image: "/images/featuredGuinense/guidance-wellbeing.png",
+    href: "/guidance/nurse-pay-ireland-hse",
+    image: "/images/articles/step5.jpg",
   },
 ];
 

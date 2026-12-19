@@ -26,23 +26,21 @@ export default function Footer() {
             {t('footerGuidance')}
           </h4>
           <ul className="space-y-2 text-sm">
-            <li><Link href="/guidance?category=nursing-students" className="hover:text-white">{t('nursingStudents')}</Link></li>
-            <li><Link href="/guidance?category=career-development" className="hover:text-white">{t('careerDevelopment')}</Link></li>
-            <li><Link href="/guidance?category=leadership" className="hover:text-white">{t('leadership')}</Link></li>
-            <li><Link href="/guidance?category=wellbeing" className="hover:text-white">{t('wellbeing')}</Link></li>
-            <li><Link href="/guidance?category=international-nursing" className="hover:text-white">{t('internationalNursing')}</Link></li>
+            <li><Link href="/guidance?category=path-to-ireland" className="hover:text-white">{t('topicPath')}</Link></li>
+            <li><Link href="/guidance?category=english-tests" className="hover:text-white">{t('topicEnglish')}</Link></li>
+            <li><Link href="/guidance?category=leadership-wellbeing" className="hover:text-white">{t('topicLeadership')}</Link></li>
           </ul>
         </div>
 
-        {/* Community */}
+        {/* About */}
         <div>
           <h4 className="text-white font-medium mb-4">
-            {t('footerCommunity')}
+            {t('about')}
           </h4>
           <ul className="space-y-2 text-sm">
-            <li><Link href="/community" className="hover:text-white">{t('footerJoinCommunity')}</Link></li>
-            <li><Link href="/community/rules" className="hover:text-white">{t('footerCommunityGuidelines')}</Link></li>
+            <li><Link href="/consultation" className="hover:text-white">{t('consultation')}</Link></li>
             <li><Link href="/about" className="hover:text-white">{t('footerAboutFounder')}</Link></li>
+            <li><Link href="/contact" className="hover:text-white">{t('contactNav')}</Link></li>
           </ul>
         </div>
 
@@ -52,9 +50,9 @@ export default function Footer() {
             {t('footerLegal')}
           </h4>
           <ul className="space-y-2 text-sm">
-            <li><a href="#" className="hover:text-white">{t('footerDisclaimer')}</a></li>
-            <li><a href="#" className="hover:text-white">{t('footerPrivacy')}</a></li>
-            <li><a href="#" className="hover:text-white">{t('footerTerms')}</a></li>
+            <li><a href="/disclaimer" className="hover:text-white">{t('footerDisclaimer')}</a></li>
+            <li><a href="/privacy" className="hover:text-white">{t('footerPrivacy')}</a></li>
+            <li><a href="/terms" className="hover:text-white">{t('footerTerms')}</a></li>
           </ul>
         </div>
       </div>
@@ -63,7 +61,7 @@ export default function Footer() {
       <div className="border-t border-slate-800">
         <div className="max-w-6xl mx-auto px-6 py-6 flex flex-col md:flex-row items-center justify-between text-sm text-slate-500">
           <p>
-            © {new Date().getFullYear()} {t('footerCopyright')}
+            © 2025–{new Date().getFullYear()} {t('footerCopyright')}
           </p>
           <p className="mt-2 md:mt-0">
             {t('footerEducational')}

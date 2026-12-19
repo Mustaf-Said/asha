@@ -1,10 +1,11 @@
 import { groq } from "next-sanity";
+import { NOT_HIDDEN } from "@/lib/hiddenArticles";
 
 /* ---------------------------------
    Categories
 ---------------------------------- */
 export const categoriesQuery = groq`
-  *[_type == "category"] | order(title asc) {
+  *[_type == "category" && count(*[_type == "article" && ${NOT_HIDDEN} && references(^._id)]) > 0] | order(title asc) {
     _id,
     title,
     "slug": slug.current
@@ -15,7 +16,7 @@ export const categoriesQuery = groq`
    GUIDANCE ARTICLES
 ---------------------------------- */
 export const articlesQuery = groq`
-  *[_type == "article"] | order(publishedAt desc) {
+  *[_type == "article" && ${NOT_HIDDEN}] | order(publishedAt desc) {
     _id,
     title,
     title_so,
@@ -34,7 +35,7 @@ export const articlesQuery = groq`
 `;
 
 export const articleBySlugQuery = groq`
-  *[_type == "article" && slug.current == $slug][0] {
+  *[_type == "article" && slug.current == $slug && ${NOT_HIDDEN}][0] {
     title,
     title_so,
     title_ar,
@@ -58,6 +59,7 @@ export const articleBySlugQuery = groq`
 export const relatedArticlesQuery = groq`
   *[
     _type == "article" &&
+    ${NOT_HIDDEN} &&
     category._ref == $categoryId &&
     slug.current != $slug
   ][0...3] {
@@ -75,6 +77,7 @@ export const relatedArticlesQuery = groq`
 export const articlesByCategoryQuery = groq`
   *[
     _type == "article" &&
+    ${NOT_HIDDEN} &&
     (!defined($category) || category->slug.current == $category)
   ] | order(publishedAt desc) {
     _id,

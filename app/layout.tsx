@@ -18,8 +18,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Asha Nursing Platform | Guidance, Community & Resources",
-  description: "Professional nursing platform providing structured guidance, peer support community, and digital products for nurses at all levels.",
+  title: "Arab Nurse Mentor | Consultation for Nurses Moving to Ireland",
+  description: "1:1 guidance for Arab nurses who want to work in Ireland: registration, English exams, interviews and moving.",
   keywords: "nursing, guidance, community, professional development, nursing education",
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"),
 };

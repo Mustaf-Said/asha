@@ -70,7 +70,10 @@ export default async function GuidancePage({
                   key={article._id}
                   title={localized.localizedTitle || article.title}
                   excerpt={localized.localizedExcerpt || article.excerpt}
+                  titleAr={article.title_ar}
+                  excerptAr={article.excerpt_ar}
                   category={article.category.title}
+                  categorySlug={article.category.slug}
                   slug={article.slug}
                   mainImage={article.mainImage}
                 />
