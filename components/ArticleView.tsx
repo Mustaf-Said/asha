@@ -55,23 +55,23 @@ export default function ArticleView({ article, related }: { article: any; relate
           </div>
         )}
 
-        <div className={`prose prose-slate max-w-none mt-10 ${contentIsAr ? "prose-lg leading-loose" : ""}`} dir={contentIsAr ? "rtl" : "ltr"}>
+        <div className={`prose prose-slate prose-lg max-w-none mt-10 prose-headings:font-semibold prose-headings:text-teal-900 prose-a:text-teal-700 ${contentIsAr ? "leading-loose" : ""}`} dir={contentIsAr ? "rtl" : "ltr"}>
           <PortableText value={content} />
         </div>
       </div>
 
       {related.length > 0 && (
         <section className="mt-16 border-t border-slate-200 pt-10 max-w-6xl mx-auto px-6">
-          <h2 className="text-xl font-semibold text-slate-900 mb-6">{t("relatedArticles")}</h2>
+          <h2 className="text-2xl font-semibold text-teal-900 mb-6">{t("relatedArticles")}</h2>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {related.map((item) => {
               const rTitle = (isAr && item.title_ar) || item.title;
               const rExcerpt = (isAr && item.excerpt_ar) || item.excerpt;
               return (
                 <a key={item._id} href={`/guidance/${item.slug}`} className="block border border-slate-200 rounded-xl p-5 hover:shadow-md transition">
-                  <h3 className="font-medium text-slate-900">{rTitle}</h3>
-                  {rExcerpt && <p className="mt-2 text-sm text-slate-600">{rExcerpt}</p>}
-                  <span className="mt-4 inline-block text-sm text-teal-600 font-medium">{t("readMore")}</span>
+                  <h3 className="text-lg font-semibold text-teal-900">{rTitle}</h3>
+                  {rExcerpt && <p className="mt-2 text-base text-slate-600">{rExcerpt}</p>}
+                  <span className="mt-4 inline-block text-teal-600 font-medium">{t("readMore")}</span>
                 </a>
               );
             })}

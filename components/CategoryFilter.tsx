@@ -26,7 +26,7 @@ export default function CategoryFilter({
       {/* ALL */}
       <Link
         href={pathname}
-        className={`block w-full rounded-full px-5 py-2.5 text-sm font-medium transition-all duration-200
+        className={`block w-full rounded-full px-5 py-2.5 text-base font-medium transition-all duration-200
           ${!activeCategory
             ? "bg-teal-600 text-white shadow-sm"
             : "bg-white text-slate-700 border border-slate-200 hover:bg-teal-50 hover:text-teal-700"
@@ -44,7 +44,7 @@ export default function CategoryFilter({
           <Link
             key={cat._id}
             href={`${pathname}?category=${cat.slug}`}
-            className={`block w-full rounded-full px-5 py-2.5 text-sm font-medium transition-all duration-200
+            className={`block w-full rounded-full px-5 py-2.5 text-base font-medium transition-all duration-200
               ${isActive
                 ? "bg-teal-50 text-teal-700 border border-teal-200 shadow-sm"
                 : "bg-white text-slate-700 border border-slate-200 hover:bg-teal-50 hover:text-teal-700"

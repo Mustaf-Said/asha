@@ -52,19 +52,19 @@ export default function GuidanceCard({
       )}
 
       <div className="p-6">
-        <span className="text-xs text-teal-600 font-medium">
+        <span className="inline-block text-xs font-medium text-teal-700 bg-teal-50 px-3 py-1 rounded-full">
           {shownCategory}
         </span>
 
-        <h3 className="mt-2 text-lg font-medium text-slate-900">
+        <h3 className="mt-2 text-xl font-semibold text-teal-900">
           {shownTitle}
         </h3>
 
-        <p className="mt-2 text-sm text-slate-600">
+        <p className="mt-2 text-base text-slate-600 leading-relaxed">
           {shownExcerpt}
         </p>
 
-        <span className="mt-4 inline-block text-teal-600 text-sm font-medium">
+        <span className="mt-4 inline-block text-teal-600 font-medium">
           {t("readMore")}
         </span>
       </div>
