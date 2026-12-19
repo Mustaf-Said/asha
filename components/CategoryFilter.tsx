@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import { usePathname, useSearchParams } from "next/navigation";
+import { useTranslations } from "@/lib/translations";
+import { categoryKey } from "@/lib/categoryLabel";
 
 type Category = {
   _id: string;
@@ -17,6 +19,7 @@ export default function CategoryFilter({
   const pathname = usePathname();
   const searchParams = useSearchParams();
   const activeCategory = searchParams.get("category");
+  const { t } = useTranslations();
 
   return (
     <div className="flex flex-col items-start gap-2  max-w-xs">
@@ -30,7 +33,7 @@ export default function CategoryFilter({
           }
         `}
       >
-        All
+        {t("guidanceAll")}
       </Link>
 
       {/* Categories */}
@@ -49,7 +52,7 @@ export default function CategoryFilter({
               hover:translate-x-1
             `}
           >
-            {cat.title}
+            {(() => { const k = categoryKey(cat.slug); return k ? t(k) : cat.title; })()}
           </Link>
         );
       })}
