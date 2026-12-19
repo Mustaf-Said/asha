@@ -31,7 +31,7 @@ export const translations = {
 
     // Categories
     categoriesTitle: "Explore by Category",
-    topicPath: "The Path to Ireland",
+    topicPath: "Key Steps to Ireland",
     topicPathDesc: "Step by step: English test, adaptation or aptitude test, and pay",
     topicEnglish: "English Tests",
     topicEnglishDesc: "OET or IELTS: the scores you need and how to prepare",
@@ -273,7 +273,7 @@ export const translations = {
 
     // Categories
     categoriesTitle: "Baadh Qaybaha",
-    topicPath: "Jidka Ireland",
+    topicPath: "Tallaabooyinka Muhiimka ah ee Ireland",
     topicPathDesc: "Tallaabo tallaabo: imtixaanka Ingiriisiga, la-qabsiga ama imtixaanka aptitude, iyo mushaharka",
     topicEnglish: "Imtixaannada Ingiriisiga",
     topicEnglishDesc: "OET ama IELTS: dhibcaha loo baahan yahay iyo sida loo diyaargaroobo",
@@ -515,7 +515,7 @@ export const translations = {
 
     // Categories
     categoriesTitle: "استكشف حسب الفئة",
-    topicPath: "الطريق إلى إيرلندا",
+    topicPath: "خطوات أساسية نحو إيرلندا",
     topicPathDesc: "خطوة بخطوة: امتحان اللغة الإنجليزية، وفترة التأقلم أو امتحان الكفاءة، والرواتب",
     topicEnglish: "امتحانات اللغة الإنجليزية",
     topicEnglishDesc: "OET أو IELTS: الدرجات المطلوبة وطريقة الاستعداد",
